@@ -729,14 +729,14 @@ var ARTB={
 ],faq:[['Will the text stay selectable?','No. Pages become images, so text cannot be copied or searched. Keep the original.'],['Why is my compressed file bigger?','Your PDF was already efficient. Try Smallest size, or keep the original file.'],['Is there a page limit?','Yes, 60 pages at a time. Split longer PDFs first.'],['Does Doxlio add a watermark?','No.']]},
 'how-to-crop-a-pdf':{d:'2026-12-26',i:'Scanned pages often have wide white margins, dark edges or a border you do not want. Cropping trims a percentage from the top, bottom, left and right of every page, so the document looks tidy and prints larger. Here is how to do it without installing software.',s:[
 ['What cropping does','Cropping changes the visible page area. With Doxlio you choose how much to trim from each side as a percentage of the page size, and the same trim is applied to every page. It is ideal when all pages were scanned the same way. It is not the right tool if each page needs a different crop.'],
-['Step by step','<ol><li>Open <a href="/pdf-crop/">Crop PDF</a> and choose your file. A preview of the first page appears.</li><li>Move the four sliders: top, bottom, left and right. The shaded area in the preview is what will be removed.</li><li>Leave a small safety margin around text, signatures and page numbers.</li><li>Name the document if you like, then press <b>Crop PDF</b>.</li><li>Download and check a few pages, including the last one.</li></ol>'],
+['Step by step','<ol><li>Open <a href="/pdf-crop/">Crop PDF</a> and choose your file. A preview of the first page appears.</li><li>Drag the crop box on the preview with your finger or mouse — drag inside to move it, drag the edges or corners to resize — or move the four sliders. The shaded area in the preview is what will be removed.</li><li>Leave a small safety margin around text, signatures and page numbers.</li><li>Name the document if you like, then press <b>Crop PDF</b>.</li><li>Download and check a few pages, including the last one.</li></ol>'],
 ['Tips for a clean result','<ul><li>Crop a little less than you think. Cutting into a letter or a stamp looks worse than a small margin.</li><li>For scanned books, check both odd and even pages: margins can alternate.</li><li>Sideways pages should be fixed first with <a href="/pdf-rotate/">Rotate PDF</a>, so top and bottom mean what you expect.</li><li>To remove a whole page instead, use <a href="/pdf-delete/">Delete PDF pages</a>.</li></ul>'],
 ['Can cropped content come back?','Treat the cropped file as final and keep your original. Some PDF editors can reveal areas outside the crop box, so never rely on cropping to hide private information. To hide content properly, cover it before sharing and check the result, or do not share that page at all.'],
 ['Is it private?','Cropping runs in your browser. Your file is not uploaded to a Doxlio server.']
 ],faq:[['Does cropping reduce quality?','No. The page content is unchanged; only the visible area is trimmed.'],['Can I crop only one page?','The same crop applies to all pages. Split the PDF first if one page needs different treatment.'],['Does it work on a phone?','Yes, in a current mobile browser.']]},
 'how-to-sign-a-pdf':{d:'2026-12-26',i:'Printing, signing and scanning a document just to add your name is slow. With Doxlio you can draw your signature with a finger or mouse, or type your name in a handwriting style, then place it exactly where it belongs on the page — free, and without uploading the document.',s:[
 ['Visual signature vs digital signature','This tool places a <b>picture</b> of your signature on the page. That is what most everyday forms, agreements between people and school or office paperwork need. It is <b>not</b> a certified digital signature: it does not prove identity, does not detect later changes, and may not satisfy courts, banks or government systems that require a qualified e-signature. If an organisation asks for a certified signature, use their approved method.'],
-['Step by step','<ol><li>Open <a href="/pdf-sign/">Sign PDF</a> and choose your document.</li><li>Draw your signature in the box, or type your name and press <b>Use typed name</b>.</li><li>Use the sliders to move the signature left/right and up/down, and set its width. The preview shows the page you selected.</li><li>Choose where it goes: last page, first page, every page, or one page number.</li><li>Press <b>Sign PDF</b>, download, and open the result to confirm the signature sits on the line.</li></ol>'],
+['Step by step','<ol><li>Open <a href="/pdf-sign/">Sign PDF</a> and choose your document.</li><li>Draw your signature in the box, or type your name and press <b>Use typed name</b>.</li><li>Drag the signature on the preview with your finger or mouse, or use the sliders to move it left/right and up/down, and set its width. The preview shows the page you selected.</li><li>Choose where it goes: last page, first page, every page, or one page number.</li><li>Press <b>Sign PDF</b>, download, and open the result to confirm the signature sits on the line.</li></ol>'],
 ['Making it look right','<ul><li>Sign at a natural size. A signature wider than about a third of the page looks pasted on.</li><li>Place it just above the signature line, not over printed text.</li><li>On a phone, draw slowly with a fingertip; clear and retry if it looks shaky.</li><li>Add the date with the same tool by typing it, or write it in the form fields first.</li></ul>'],
 ['Safety','Only sign documents you have read and agree with, and only with your own signature. Never sign for someone else unless you are legally allowed to. Keep the unsigned original and the signed copy.'],
 ['Is it private?','Your document and signature are processed in your browser and are not uploaded to a Doxlio server. Close the page when you finish on a shared device.']
@@ -749,7 +749,7 @@ var ARTB={
 ['Is it private?','Rotation runs in your browser. Your PDF is not uploaded to a Doxlio server.']
 ],faq:[['Can I rotate just one page?','Yes. Tick only that page, or select its number as a range.'],['Will text stay selectable?','Yes. Only the page angle changes.'],['Why do I only see 80 previews?','For very long PDFs, previews show the first 80 pages, but rotate-all and ranges still apply to every page.']]},
 'how-to-add-a-watermark-to-a-pdf':{d:'2026-12-26',i:'A watermark such as CONFIDENTIAL, DRAFT or COPY marks how a document should be treated. With Doxlio you can write the text in English, Urdu, Arabic or another script, then move it up, down, left or right, change its size, angle and opacity, and preview it on the page before saving.',s:[
-['Step by step','<ol><li>Open <a href="/pdf-watermark/">Add watermark</a> and choose your PDF.</li><li>Type the watermark text. Urdu and Arabic text works because the text is drawn as an image.</li><li>Move it with the <b>left/right</b> and <b>up/down</b> sliders. 50% and 50% is the centre of the page.</li><li>Set the text size, rotation and opacity. A diagonal angle around 45° with low opacity is the classic look.</li><li>Check the first-page preview, name the document and press <b>Add watermark</b>.</li><li>Download and open the result to check a few pages.</li></ol>'],
+['Step by step','<ol><li>Open <a href="/pdf-watermark/">Add watermark</a> and choose your PDF.</li><li>Type the watermark text. Urdu and Arabic text works because the text is drawn as an image.</li><li>Drag it on the preview with your finger or mouse, or move it with the <b>left/right</b> and <b>up/down</b> sliders. 50% and 50% is the centre of the page.</li><li>Set the text size, rotation and opacity. A diagonal angle around 45° with low opacity is the classic look.</li><li>Check the first-page preview, name the document and press <b>Add watermark</b>.</li><li>Download and open the result to check a few pages.</li></ol>'],
 ['Choosing settings that stay readable','<ul><li><b>Opacity:</b> 15–30% marks the page without fighting the text.</li><li><b>Size:</b> large enough to notice at a glance, small enough not to cover whole paragraphs.</li><li><b>Position:</b> centre for drafts; a corner at low opacity for copies and samples.</li><li><b>Colour:</b> grey is neutral. Red reads as a warning; use it only when that is the message.</li></ul>'],
 ['What a watermark cannot do','A visible watermark is a label, not protection. It does not stop copying, and a determined person can cover or remove it. Never rely on a watermark to keep information secret. Share sensitive documents only with people who should see them.'],
 ['Every page or one page?','The watermark is placed at the same relative position on every page, which suits drafts and confidential files. If only one page needs marking, split that page out with <a href="/pdf-split/">Split PDF</a>, watermark it, then merge it back with <a href="/pdf-merge/">Merge PDF</a>.'],
@@ -1108,6 +1108,64 @@ function bindSlider(id,unit,cb){
  var el=$(id);if(!el)return;
  el.oninput=function(){$(id+'V').textContent=el.value+(unit||'');if(cb)cb(+el.value)};
 }
+function setSlider(id,val,unit){
+ var el=$(id);if(!el)return;
+ el.value=val;var lab=$(id+'V');if(lab)lab.textContent=val+(unit||'');
+}
+/* Touch/mouse drag on previews (sliders remain the keyboard path).
+   Dragging is relative: grab anywhere on the preview and move; the item
+   follows by the same distance, so it never jumps to the finger. */
+function clampNum(v,lo,hi){return Math.max(lo,Math.min(hi,v))}
+function pctFromDrag(startPct,deltaPx,sizePx){
+ if(!sizePx)return clampNum(Math.round(startPct),0,100);
+ return clampNum(Math.round(startPct+deltaPx/sizePx*100),0,100);
+}
+/* Crop drag math. v = margins % {top,bottom,left,right} (sliders cap each at 45,
+   so the box is always at least 10% of the page in each dimension).
+   mode: 'move', or edge/corner 'n','s','e','w','ne','nw','se','sw'.
+   dx/dy are drag distances in % of page width/height. */
+function cropDragMath(v,mode,dx,dy){
+ var top=v.top,bottom=v.bottom,left=v.left,right=v.right;
+ if(mode==='move'){
+  var sx=clampNum(dx,-left,right); /* shift right: left grows, right shrinks */
+  sx=clampNum(sx,right-45,45-left);
+  left+=sx;right-=sx;
+  var sy=clampNum(dy,-top,bottom);
+  sy=clampNum(sy,bottom-45,45-top);
+  top+=sy;bottom-=sy;
+ }else{
+  if(mode.indexOf('w')>=0)left=clampNum(left+dx,0,Math.min(45,90-right));
+  if(mode.indexOf('e')>=0)right=clampNum(right-dx,0,Math.min(45,90-left));
+  if(mode.indexOf('n')>=0)top=clampNum(top+dy,0,Math.min(45,90-bottom));
+  if(mode.indexOf('s')>=0)bottom=clampNum(bottom-dy,0,Math.min(45,90-top));
+ }
+ return{top:Math.round(top),bottom:Math.round(bottom),left:Math.round(left),right:Math.round(right)};
+}
+function makeDraggable(el,handlers){
+ if(!el)return;
+ var drag=null;
+ el.addEventListener('pointerdown',function(e){
+  if(drag||(e.button!=null&&e.button>0))return;
+  var rect=el.getBoundingClientRect();
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,rect:rect};
+  try{el.setPointerCapture(e.pointerId)}catch(_){}
+  el.classList.add('dragging');
+  if(handlers.start)handlers.start(e);
+  e.preventDefault();
+ });
+ el.addEventListener('pointermove',function(e){
+  if(!drag||e.pointerId!==drag.id)return;
+  handlers.move(e.clientX-drag.x,e.clientY-drag.y,drag.rect,e);
+  e.preventDefault();
+ });
+ ['pointerup','pointercancel'].forEach(function(n){
+  el.addEventListener(n,function(e){
+   if(!drag||e.pointerId!==drag.id)return;
+   drag=null;el.classList.remove('dragging');
+   if(handlers.end)handlers.end(e);
+  });
+ });
+}
 
 /* ----- Rotate PDF ----- */
 function drawRotate(){
@@ -1187,11 +1245,13 @@ function drawRotate(){
 /* ----- Crop PDF ----- */
 function drawCrop(){
  customShell('pdf-crop',
-  '<p class="note">Move the sliders to trim margins from every page. The shaded area will be removed. Percentages are of each page’s own size.</p>'+
+  '<p class="note">Drag the crop box on the preview with your finger or mouse — drag inside to move it, drag the edges or corners to resize. Or use the sliders. The shaded area will be removed from every page.</p>'+
   sliderRow('cropTop','Crop from top',0,45,0,'%')+sliderRow('cropBottom','Crop from bottom',0,45,0,'%')+
   sliderRow('cropLeft','Crop from left',0,45,0,'%')+sliderRow('cropRight','Crop from right',0,45,0,'%')+
   '<div class="row"><button id="cropReset">Reset crop</button></div>'+
-  '<div class="previewWrap" id="cropWrap" hidden><img id="cropImg" alt="First page preview"><div class="cropShade" id="cropShade"></div></div>','Crop PDF');
+  '<div class="previewWrap draggable" id="cropWrap" hidden aria-label="Crop preview. Drag inside the box to move it, drag its edges or corners to resize, or use the crop sliders."><img id="cropImg" alt="First page preview" draggable="false"><div class="cropShade" id="cropShade">'+
+  ['nw','n','ne','w','e','sw','s','se'].map(function(m){return '<span class="cropHandle ch-'+m+'" data-mode="'+m+'" aria-hidden="true"></span>'}).join('')+
+  '</div></div>','Crop PDF');
  var st={file:null,pdf:null};
  function vals(){return{top:+$('cropTop').value,bottom:+$('cropBottom').value,left:+$('cropLeft').value,right:+$('cropRight').value}}
  function paint(){
@@ -1200,9 +1260,23 @@ function drawCrop(){
  }
  ['cropTop','cropBottom','cropLeft','cropRight'].forEach(function(id){bindSlider(id,'%',paint)});
  $('cropReset').onclick=function(){
-  ['cropTop','cropBottom','cropLeft','cropRight'].forEach(function(id){$(id).value=0;$(id+'V').textContent='0%'});
+  ['cropTop','cropBottom','cropLeft','cropRight'].forEach(function(id){setSlider(id,0,'%')});
   paint();
  };
+ var cropDrag=null;
+ makeDraggable($('cropWrap'),{
+  start:function(e){
+   cropDrag={mode:(e.target&&e.target.getAttribute&&e.target.getAttribute('data-mode'))||'move',vals:vals()};
+  },
+  move:function(dx,dy,rect){
+   if(!cropDrag||!rect.width||!rect.height)return;
+   var v=cropDragMath(cropDrag.vals,cropDrag.mode,dx/rect.width*100,dy/rect.height*100);
+   setSlider('cropTop',v.top,'%');setSlider('cropBottom',v.bottom,'%');
+   setSlider('cropLeft',v.left,'%');setSlider('cropRight',v.right,'%');
+   paint();
+  },
+  end:function(){cropDrag=null}
+ });
  bindPdfFile(st,'-cropped',async function(){
   $('cropWrap').hidden=false;await firstPagePreview(st,'cropImg');paint();
  });
@@ -1246,7 +1320,8 @@ function drawWatermark(){
   sliderRow('wmRot','Rotation',-90,90,45,'°')+
   sliderRow('wmOp','Opacity',5,90,25,'%')+
   '<label class="f"><span>Colour</span><input type="color" id="wmColor" value="#808080"></label>'+
-  '<div class="previewWrap" id="wmWrap" hidden><img id="wmImg" alt="First page preview"><span id="wmPrev"></span></div>'+
+  '<p class="note">Drag the watermark on the preview with your finger or mouse, or use the sliders.</p>'+
+  '<div class="previewWrap draggable" id="wmWrap" hidden aria-label="Watermark preview. Drag to move the watermark, or use the position sliders."><img id="wmImg" alt="First page preview" draggable="false"><span id="wmPrev"></span></div>'+
   '<p class="note">Preview shows the first page. The watermark is placed at the same relative position on every page.</p>','Add watermark');
  var st={file:null,pdf:null,pageW:595};
  function paint(){
@@ -1259,6 +1334,17 @@ function drawWatermark(){
  }
  ['wmX','wmY','wmSize','wmRot','wmOp'].forEach(function(id){bindSlider(id,id==='wmSize'?' pt':id==='wmRot'?'°':'%',paint)});
  $('wmText').oninput=paint;$('wmColor').oninput=paint;
+ var wmDrag=null;
+ makeDraggable($('wmWrap'),{
+  start:function(){wmDrag={x:+$('wmX').value,y:+$('wmY').value}},
+  move:function(dx,dy,rect){
+   if(!wmDrag)return;
+   setSlider('wmX',pctFromDrag(wmDrag.x,dx,rect.width),'%');
+   setSlider('wmY',pctFromDrag(wmDrag.y,dy,rect.height),'%');
+   paint();
+  },
+  end:function(){wmDrag=null}
+ });
  bindPdfFile(st,'-watermarked',async function(){
   $('wmWrap').hidden=false;
   var th=await firstPagePreview(st,'wmImg');st.pageW=th.w;paint();
@@ -1334,7 +1420,8 @@ function drawSign(){
   sliderRow('sigW','Signature width',10,60,30,'% of page')+
   '<label class="f"><span>Put signature on</span><select id="sigPages"><option value="last" selected>Last page</option><option value="first">First page</option><option value="all">Every page</option><option value="one">One page number…</option></select></label>'+
   '<label class="f"><span>Page number (only for “One page number”)</span><input type="text" id="sigPageNo" value="1"></label>'+
-  '<div class="previewWrap" id="sigWrap" hidden><img id="sigImg" alt="Page preview"><img id="sigPrev" alt="Signature preview"></div>','Sign PDF');
+  '<p class="note">Drag the signature on the preview with your finger or mouse, or use the sliders.</p>'+
+  '<div class="previewWrap draggable" id="sigWrap" hidden aria-label="Signature preview. Drag to move the signature, or use the position sliders."><img id="sigImg" alt="Page preview" draggable="false"><img id="sigPrev" alt="Signature preview" draggable="false"></div>','Sign PDF');
  var st={file:null,pdf:null,hasSig:false};
  var pad=$('sigPad'),px=pad.getContext('2d');px.lineWidth=3;px.lineCap='round';px.lineJoin='round';px.strokeStyle='#1b2a6b';
  var drawing=false,last=null;
@@ -1366,6 +1453,17 @@ function drawSign(){
   st.hasSig=true;refreshSigPreview();say('Typed signature ready. Move it with the sliders.','ok');
  };
  ['sigX','sigY','sigW'].forEach(function(id){bindSlider(id,id==='sigW'?'% of page':'%',paint)});
+ var sigDrag=null;
+ makeDraggable($('sigWrap'),{
+  start:function(){sigDrag={x:+$('sigX').value,y:+$('sigY').value}},
+  move:function(dx,dy,rect){
+   if(!sigDrag)return;
+   setSlider('sigX',pctFromDrag(sigDrag.x,dx,rect.width),'%');
+   setSlider('sigY',pctFromDrag(sigDrag.y,dy,rect.height),'%');
+   paint();
+  },
+  end:function(){sigDrag=null}
+ });
  async function previewPage(){
   if(!st.pdf)return;
   var mode=$('sigPages').value,idx=mode==='first'||mode==='all'?0:mode==='last'?st.pdf.n-1:Math.max(0,Math.min(st.pdf.n-1,(parseInt($('sigPageNo').value,10)||1)-1));
@@ -1400,7 +1498,7 @@ function drawSign(){
 }
 
 var CUSTOM={'pdf-rotate':drawRotate,'pdf-crop':drawCrop,'pdf-watermark':drawWatermark,'pdf-compress':drawCompress,'pdf-sign':drawSign};
-window.__dx={normAngle:normAngle,cropBoxMath:cropBoxMath,wmPlacement:wmPlacement,outPdfName:outPdfName};
+window.__dx={normAngle:normAngle,cropBoxMath:cropBoxMath,wmPlacement:wmPlacement,outPdfName:outPdfName,pctFromDrag:pctFromDrag,cropDragMath:cropDragMath,clampNum:clampNum};
 
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('/sw.js').catch(function(){});
 
