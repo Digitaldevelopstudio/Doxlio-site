@@ -1,4 +1,48 @@
-(function(){var s=document.getElementById('seo');if(s)s.parentNode.removeChild(s);document.getElementById('views').innerHTML="\n\n<div class=\"view\" id=\"v-home\">\n<div class=\"heroX\"><div class=\"hero\"><h1>Every document. One smart place.</h1><p>Scan, OCR, edit PDFs and build resumes and cover letters in your browser. Free to use — no sign-up required.</p>\n<input type=\"text\" id=\"hsearch\" placeholder=\"Search tools: pdf, scan, resume…\" aria-label=\"Search tools\" autocomplete=\"off\"><div class=\"row\" style=\"justify-content:inherit;margin-top:14px\"><a class=\"btn p\" href=\"#/scanner\">Scan a document</a><a class=\"btn\" href=\"#/pdf-merge\">Merge PDFs</a><a class=\"btn\" href=\"#/resume\">Build a resume</a></div></div><svg viewBox=\"0 0 520 400\" role=\"img\" aria-label=\"Illustration of a scanned document, PDF and image tools\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"hg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a4cff\"/><stop offset=\"1\" stop-color=\"#5b21f5\"/></linearGradient><linearGradient id=\"hg2\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#dbe6ff\"/><stop offset=\"1\" stop-color=\"#e9defe\"/></linearGradient><filter id=\"sh\" x=\"-20%\" y=\"-20%\" width=\"140%\" height=\"150%\"><feDropShadow dx=\"0\" dy=\"10\" stdDeviation=\"10\" flood-color=\"#1d2a78\" flood-opacity=\".22\"/></filter></defs>\n<circle cx=\"270\" cy=\"200\" r=\"170\" fill=\"url(#hg2)\"/><circle cx=\"440\" cy=\"70\" r=\"26\" fill=\"#c9d8ff\"/><circle cx=\"60\" cy=\"330\" r=\"18\" fill=\"#e0d3ff\"/>\n<g filter=\"url(#sh)\"><rect x=\"120\" y=\"70\" width=\"210\" height=\"270\" rx=\"16\" fill=\"#fff\" transform=\"rotate(-9 225 205)\" stroke=\"#cfdaf7\"/><rect x=\"150\" y=\"60\" width=\"210\" height=\"270\" rx=\"16\" fill=\"#fff\" transform=\"rotate(5 255 195)\" stroke=\"#cfdaf7\"/></g>\n<g filter=\"url(#sh)\"><rect x=\"165\" y=\"55\" width=\"215\" height=\"285\" rx=\"16\" fill=\"#fff\"/></g>\n<rect x=\"165\" y=\"55\" width=\"215\" height=\"46\" rx=\"16\" fill=\"url(#hg)\"/><rect x=\"165\" y=\"85\" width=\"215\" height=\"16\" fill=\"url(#hg)\"/><circle cx=\"192\" cy=\"78\" r=\"9\" fill=\"#fff\" opacity=\".9\"/><rect x=\"210\" y=\"72\" width=\"90\" height=\"12\" rx=\"6\" fill=\"#fff\" opacity=\".9\"/>\n<rect x=\"188\" y=\"124\" width=\"150\" height=\"10\" rx=\"5\" fill=\"#c7d3f2\"/><rect x=\"188\" y=\"146\" width=\"168\" height=\"10\" rx=\"5\" fill=\"#dbe3f8\"/><rect x=\"188\" y=\"168\" width=\"130\" height=\"10\" rx=\"5\" fill=\"#dbe3f8\"/><rect x=\"188\" y=\"190\" width=\"160\" height=\"10\" rx=\"5\" fill=\"#dbe3f8\"/><rect x=\"188\" y=\"212\" width=\"110\" height=\"10\" rx=\"5\" fill=\"#dbe3f8\"/>\n<rect x=\"188\" y=\"244\" width=\"70\" height=\"52\" rx=\"8\" fill=\"#e8efff\"/><path d=\"M196 288l20-22 14 14 10-9 18 17z\" fill=\"#8aa7f5\"/><circle cx=\"244\" cy=\"258\" r=\"6\" fill=\"#ffd27a\"/>\n<g stroke=\"#1d4ed8\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M150 108v-30h30\"/><path d=\"M395 78h-30\"/><path d=\"M395 78v30\"/><path d=\"M150 320v30h30\"/><path d=\"M395 320v30h-30\"/></g>\n<rect x=\"140\" y=\"205\" width=\"260\" height=\"5\" rx=\"2.5\" fill=\"#06b6d4\" opacity=\".85\"/>\n<g filter=\"url(#sh)\"><rect x=\"372\" y=\"236\" width=\"104\" height=\"60\" rx=\"14\" fill=\"#fff\"/><rect x=\"384\" y=\"248\" width=\"40\" height=\"36\" rx=\"8\" fill=\"#e53935\"/><text x=\"404\" y=\"271\" font-family=\"Arial\" font-size=\"13\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">PDF</text><rect x=\"432\" y=\"254\" width=\"32\" height=\"8\" rx=\"4\" fill=\"#c7d3f2\"/><rect x=\"432\" y=\"270\" width=\"24\" height=\"8\" rx=\"4\" fill=\"#dbe3f8\"/></g>\n<g filter=\"url(#sh)\"><circle cx=\"118\" cy=\"270\" r=\"34\" fill=\"#fff\"/><circle cx=\"118\" cy=\"270\" r=\"22\" fill=\"url(#hg)\"/><path d=\"M107 271l8 8 14-16\" stroke=\"#fff\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>\n<g filter=\"url(#sh)\"><rect x=\"40\" y=\"110\" width=\"84\" height=\"44\" rx=\"12\" fill=\"#fff\"/><text x=\"82\" y=\"138\" font-family=\"Arial\" font-size=\"15\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">OCR</text></g></svg></div>\n<div id=\"homeTools\"></div><div id=\"homeGuides\"></div>\n<h2>Why Doxlio</h2>\n<div class=\"why\"><div class=\"card\"><h3>Private by design</h3><p>Files are processed on your device and are not uploaded to a Doxlio server.</p></div><div class=\"card\"><h3>No account</h3><p>Open a tool and use it. Nothing to sign up for.</p></div><div class=\"card\"><h3>Real processing</h3><p>The scanner warps real pixels, OCR uses Tesseract, PDFs are edited with pdf-lib.</p></div></div>\n<h2>How it works</h2><div class=\"steps\"><div class=\"card\"><b class=\"n\">1</b><h3>Pick a tool</h3><p>Scan, OCR, edit PDFs, convert images or build a resume.</p></div><div class=\"card\"><b class=\"n\">2</b><h3>Add your file</h3><p>Use the camera or choose a file. It is processed in your browser.</p></div><div class=\"card\"><b class=\"n\">3</b><h3>Download</h3><p>Save the result. Closing the page discards your work; Doxlio keeps nothing.</p></div></div><h2>What is Doxlio?</h2><div class=\"card\"><p><b>Doxlio</b> is a free online toolkit for everyday documents: scan with your phone, extract text with OCR, merge, split and convert PDFs, edit text in images, and build resumes and cover letters. The name joins <b>“Dox”</b>, short for documents, with <b>“folio”</b>, an old word for a page or sheet. Free to use — no sign-up required, and your files are processed in your browser.</p></div><h2>Frequently asked questions</h2><div id=\"faq\"></div>\n</div>\n\n<div class=\"view\" id=\"v-scanner\" hidden>\n<h1>📷 Document Scanner</h1><p>Camera or upload, four-corner crop, perspective correction, filters and multi-page PDF. Free to use — no sign-up required. <span id=\"cvst\"></span></p>\n<section id=\"s-home\" class=\"card\">\n<h1>Scan a document</h1>\n<p>Everything is processed on your device. Nothing is uploaded.</p>\n<div class=\"row\">\n<button class=\"p\" id=\"bCam\">Open camera</button>\n<label class=\"btn\" style=\"display:inline-block\">Upload image<input id=\"file\" type=\"file\" accept=\"image/jpeg,image/png,image/webp\" multiple hidden></label>\n</div>\n</section>\n\n<section id=\"s-cam\" class=\"card\" hidden>\n<div class=\"stage\"><video id=\"vid\" playsinline muted autoplay></video></div>\n<div class=\"row\"><button class=\"p\" id=\"bShot\">Capture</button><button id=\"bFlip\">Switch camera</button><button id=\"bCamX\">Close</button></div>\n</section>\n\n<section id=\"s-crop\" class=\"card\" hidden>\n<h1>Adjust the crop</h1><p>Drag any of the 8 handles: 4 corners and 4 edge midpoints.</p>\n<div class=\"stage\" id=\"cropStage\"><canvas id=\"cc\"></canvas><canvas id=\"ov\"></canvas><div class=\"scan\" id=\"scanA\"><i></i></div></div>\n<div class=\"row\"><button id=\"bAuto\">Auto detect</button><button id=\"bReset\">Reset crop</button><button class=\"p\" id=\"bScan\">Scan</button><button id=\"bCropX\">Cancel</button></div>\n</section>\n\n<section id=\"s-ed\" class=\"card\" hidden>\n<div class=\"row\"><b id=\"pgl\"></b></div>\n<div class=\"stage\"><canvas id=\"pc\"></canvas></div>\n<div class=\"row\" id=\"filters\"></div>\n<div style=\"display:grid;gap:6px;max-width:480px\">\n<label class=\"sl\">Brightness<input type=\"range\" id=\"rb\" min=\"-100\" max=\"100\" value=\"0\"><span id=\"vb\">0</span></label>\n<label class=\"sl\">Contrast<input type=\"range\" id=\"rc\" min=\"-50\" max=\"100\" value=\"0\"><span id=\"vc\">0</span></label>\n<label class=\"sl\">Sharpness<input type=\"range\" id=\"rs\" min=\"0\" max=\"100\" value=\"0\"><span id=\"vs\">0</span></label>\n</div>\n<div class=\"row\">\n<button id=\"bL\">⟲ Rotate left</button><button id=\"bR\">Rotate right ⟳</button>\n<button id=\"bBA\">Hold: before</button><button id=\"bRst\">Reset filters</button>\n<button id=\"bRe\">Re-crop</button><button id=\"bMl\">◀ Move</button><button id=\"bMr\">Move ▶</button><button id=\"bDel\">Delete</button>\n</div>\n<div class=\"thumbs\" id=\"th\"></div>\n<div class=\"row\"><button id=\"bAdd\">+ Add page</button><button id=\"bPrev\">Preview document</button><button id=\"bOcr\">Extract text (OCR)</button><button id=\"bJpg\">Download JPG</button><button class=\"p\" id=\"bPdf\">Download PDF</button></div>\n</section>\n\n</div>\n\n<div class=\"view\" id=\"v-ocr\" hidden>\n<h1>🔎 Image to Text (OCR)</h1><p>Real text recognition with Tesseract. Free to use — no sign-up required. Images stay on your device; language data downloads on first use.</p>\n<div class=\"card\"><div class=\"row\"><label class=\"btn p\">Choose image<input type=\"file\" id=\"ocrFile\" accept=\"image/jpeg,image/png,image/webp\" hidden></label><select id=\"ocrLang\" aria-label=\"Language\" style=\"width:auto\"></select><button class=\"p\" id=\"ocrRun\">Extract text</button></div>\n<img id=\"ocrPrev\" alt=\"Image to read\" hidden style=\"max-width:100%;max-height:260px;border-radius:10px;margin:8px 0\">\n<label class=\"f\"><span>Extracted text (editable)</span><textarea id=\"ocrOut\" rows=\"12\" dir=\"ltr\"></textarea></label>\n<div class=\"row\"><button id=\"ocrCopy\">Copy</button><button id=\"ocrTxt\">Download TXT</button><button id=\"ocrDoc\">Export to Word (.doc)</button></div></div>\n</div>\n\n<div class=\"view\" id=\"v-resume\" hidden>\n<h1>📄 Resume / CV Builder</h1><p>Edit on the left, see the A4 page live. Free to use — no sign-up required. Sample content is filled in; replace it or press Clear.</p>\n<div class=\"two\"><div class=\"card\"><div class=\"row\"><button id=\"rvPrint\">🖨 Print</button><button class=\"p\" id=\"rvPdf\">⬇ Save PDF</button><button id=\"rvImg\">🖼 Save Image</button></div><div class=\"row\"><button id=\"rvClear\">Clear sample</button></div><div id=\"rvForm\"></div></div><div class=\"pvbox\" id=\"rvBox\"><div id=\"rvWrap\"></div></div></div>\n</div>\n\n<div class=\"view\" id=\"v-cover\" hidden>\n<h1>✉️ Cover Letter Builder</h1><p>Fill in the details, edit the letter and print or save as PDF. Free to use — no sign-up required.</p>\n<div class=\"two\"><div class=\"card\"><div class=\"row\"><button id=\"clPrint\">🖨 Print</button><button class=\"p\" id=\"clPdf\">⬇ Save PDF</button><button id=\"clImg\">🖼 Save Image</button></div><div id=\"clForm\"></div></div><div class=\"pvbox\"><div id=\"clWrap\"></div></div></div>\n</div>\n\n<div class=\"view\" id=\"v-ai\" hidden><h1 id=\"aiH\"></h1><p>Runs through the Doxlio server using a server-side API key. Your text is sent to the AI provider to produce the result and is not stored by Doxlio. Free to use — no sign-up required.</p>\n<div class=\"card\"><div class=\"row\"><label class=\"btn\">Load .txt file<input type=\"file\" id=\"aiFile\" accept=\".txt,.md,text/plain\" hidden></label><span id=\"aiO\" style=\"min-width:160px\"></span></div>\n<label class=\"f\"><span>Your text (max 20,000 characters)</span><textarea id=\"aiIn\" rows=\"9\"></textarea></label>\n<label class=\"f\" id=\"aiX\"><span id=\"aiXl\"></span><textarea id=\"aiX2\" rows=\"5\"></textarea></label>\n<div class=\"row\"><button class=\"p\" id=\"aiRun\">Run</button></div>\n<label class=\"f\"><span>Result</span><textarea id=\"aiOut\" rows=\"12\"></textarea></label><div class=\"row\"><button id=\"aiCopy\">Copy</button></div></div></div>\n<div class=\"view\" id=\"v-text\" hidden><h1 id=\"txH\"></h1><p id=\"txD\"></p><div class=\"card\"><label class=\"f\"><span>Your text</span><textarea id=\"txIn\" rows=\"10\"></textarea></label>\n<div id=\"csP\" class=\"cs\"><button data-c=\"up\">UPPERCASE</button><button data-c=\"low\">lowercase</button><button data-c=\"title\">Title Case</button><button data-c=\"sent\">Sentence case</button><button data-c=\"trim\">Remove extra spaces</button><button data-c=\"copy\" class=\"p\">Copy</button><button data-c=\"clear\">Clear</button></div>\n<div id=\"wcP\"><div id=\"wcS\"></div></div></div></div>\n<div class=\"view\" id=\"v-contact\" hidden>\n<div class=\"ctBan\"><h1>Get in Touch</h1><p>Questions, feedback, tool ideas or business enquiries? Send us a message and we will reply by email. We welcome support requests, suggestions and partnership enquiries.</p></div>\n<div class=\"ctWrap\"><aside class=\"ctSide\"><svg viewBox=\"0 0 160 110\" role=\"img\" aria-label=\"Message sent illustration\"><rect x=\"12\" y=\"10\" width=\"104\" height=\"72\" rx=\"10\" fill=\"#fff\" stroke=\"#c7d3f2\"/><rect x=\"26\" y=\"26\" width=\"52\" height=\"8\" rx=\"4\" fill=\"#1d4ed8\"/><rect x=\"26\" y=\"42\" width=\"76\" height=\"6\" rx=\"3\" fill=\"#c7d3f2\"/><rect x=\"26\" y=\"54\" width=\"60\" height=\"6\" rx=\"3\" fill=\"#dbe3f8\"/><rect x=\"26\" y=\"66\" width=\"30\" height=\"8\" rx=\"4\" fill=\"#5b21f5\"/><circle cx=\"122\" cy=\"26\" r=\"14\" fill=\"#c8f0d8\"/><path d=\"M114 26l6 6 10-12\" stroke=\"#1b9a55\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M100 92l18 12 32-30\" stroke=\"#1d4ed8\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n<h2>We welcome useful feedback</h2><p>To help us understand an issue, include the tool name, what you expected to happen, what happened instead, and your device and browser.</p><p><b>Privacy tip:</b> do not send passwords, payment card details, ID numbers or other sensitive information in this form.</p><p><a href=\"#/privacy\">Read our Privacy Policy →</a></p><p id=\"ctMail\"></p></aside>\n<form id=\"ctForm\" class=\"ctFormBox\" novalidate autocomplete=\"on\"><h2>Send us a message</h2><p>All fields are required.</p><div id=\"ctNote\"></div>\n<div class=\"hp\" aria-hidden=\"true\"><label>Leave this field empty<input type=\"text\" name=\"_gotcha\" tabindex=\"-1\" autocomplete=\"off\"></label></div>\n<label class=\"f\" for=\"ctName\"><span>Full name</span><input type=\"text\" id=\"ctName\" name=\"name\" autocomplete=\"name\" maxlength=\"100\" required aria-describedby=\"eName\"></label><div class=\"fe\" id=\"eName\" role=\"alert\"></div>\n<label class=\"f\" for=\"ctEmail\"><span>Email address</span><input type=\"text\" id=\"ctEmail\" name=\"email\" inputmode=\"email\" autocomplete=\"email\" maxlength=\"254\" required aria-describedby=\"eEmail\"></label><div class=\"fe\" id=\"eEmail\" role=\"alert\"></div>\n<label class=\"f\" for=\"ctSubject\"><span>Subject</span><select id=\"ctSubject\" name=\"subject\" required aria-describedby=\"eSubject\"><option value=\"\">Select a subject</option><option>Tool not working (bug report)</option><option>Tool idea / feature request</option><option>General feedback</option><option>Business enquiry</option><option>Other</option></select></label><div class=\"fe\" id=\"eSubject\" role=\"alert\"></div>\n<label class=\"f\" for=\"ctMessage\"><span>Message</span><textarea id=\"ctMessage\" name=\"message\" rows=\"6\" maxlength=\"5000\" required placeholder=\"Describe your question or feedback…\" aria-describedby=\"eMessage\"></textarea></label><div class=\"fe\" id=\"eMessage\" role=\"alert\"></div>\n<button class=\"p\" id=\"ctBtn\" type=\"submit\">Submit Message</button><div id=\"ctMsg\" role=\"status\" aria-live=\"polite\" style=\"margin-top:8px\"></div>\n<div class=\"tips\"><b>What to include:</b><ul><li>Tool name and page URL</li><li>Steps to reproduce a bug</li><li>Device and browser, if relevant</li></ul></div></form></div></div>\n<div class=\"view\" id=\"v-ite\" hidden><h1>✏️ Edit Text in Image</h1>\n<p>Upload an image and Doxlio scans the text automatically. Tap any text on the image and edit it right there, then save. Font, size and colour are matched automatically. Free to use — no sign-up required. Everything runs on your device.</p>\n<p class=\"note\">Use this only on images you own or have permission to edit. Do not use it to alter IDs, certificates, receipts or other documents in order to mislead anyone.</p>\n<div class=\"card\"><div class=\"row\"><select id=\"iteLang\" style=\"width:auto\" aria-label=\"Text language\"></select><label class=\"btn p\">Choose image<input type=\"file\" id=\"iteFile\" accept=\"image/jpeg,image/png,image/webp\" hidden></label><button id=\"iteScan\" disabled>Re-scan text</button></div>\n<div class=\"row\"><select id=\"iteMode\" style=\"width:auto\" aria-label=\"Edit mode\"><option value=\"line\">Edit whole lines</option><option value=\"word\">Edit single words</option><option value=\"manual\">Draw an area manually</option></select><select id=\"iteZoom\" style=\"width:auto\" aria-label=\"Zoom\"><option value=\"1\">Zoom 100%</option><option value=\"1.5\">Zoom 150%</option><option value=\"2\">Zoom 200%</option><option value=\"3\">Zoom 300%</option></select></div>\n<div class=\"row\"><button id=\"iteUndo\">Undo</button><button id=\"iteReset\">Reset image</button><button class=\"p\" id=\"iteDlPng\">Save PNG</button><button id=\"iteDlJpg\">Save JPG</button></div>\n<div id=\"iteSt\" class=\"note\" role=\"status\"></div>\n<div class=\"pvbox\" id=\"iteBox\" style=\"overflow:auto\"><div id=\"iteStage\" style=\"position:relative;width:100%\"><canvas id=\"iteCv\" width=\"10\" height=\"10\" style=\"display:block;width:100%;height:auto\"></canvas><canvas id=\"iteOv\" width=\"10\" height=\"10\" style=\"position:absolute;left:0;top:0;width:100%;height:100%\"></canvas>\n<div id=\"iteBusy\" class=\"iteBusy\" hidden><span class=\"spin\"></span><b id=\"iteBusyT\">Doxlio is analyzing the text…</b></div>\n<input type=\"text\" id=\"iteInline\" class=\"iteInline\" hidden aria-label=\"Edit text\" autocomplete=\"off\">\n<div id=\"iteBar\" class=\"iteBar\" hidden><button class=\"p\" id=\"iteInOk\" aria-label=\"Done\">✔</button><button id=\"iteDel\" aria-label=\"Delete text\">🗑</button><button id=\"iteStyle\" aria-label=\"Font, size and colour\">⚙</button><button id=\"iteInNo\" aria-label=\"Cancel\">✕</button></div></div></div>\n<details id=\"itePanel\" hidden><summary>More options: font, size, colour, position</summary><label class=\"f\"><span>New text (shown in the chosen font)</span><textarea id=\"iteText\" rows=\"2\"></textarea></label>\n<div id=\"iteTop\" class=\"cs\"></div><label class=\"f\"><span>Font (matched automatically)</span><select id=\"iteFont\"></select></label><button id=\"iteMoreFonts\" style=\"margin:4px 0\">Find a closer font (load more fonts)</button><label class=\"btn\" style=\"margin:4px 0\">Use my own font file<input type=\"file\" id=\"iteFontFile\" accept=\".ttf,.otf,.woff,.woff2\" hidden></label>\n<div class=\"row\"><label class=\"f\" style=\"flex:1\"><span>Size (px)</span><input type=\"text\" id=\"iteSize\" inputmode=\"numeric\"></label><label class=\"f\" style=\"flex:1\"><span>Colour</span><input type=\"color\" id=\"iteColor\"></label></div>\n<div class=\"row\"><label class=\"chk\"><input type=\"checkbox\" id=\"iteBold\"> Bold</label><label class=\"chk\"><input type=\"checkbox\" id=\"iteItalic\"> Italic</label></div>\n<div class=\"row\"><label class=\"f\" style=\"flex:1\"><span>Alignment</span><select id=\"iteAlign\"><option value=\"left\">Left</option><option value=\"center\">Centre</option><option value=\"right\">Right</option></select></label><label class=\"f\" style=\"flex:1\"><span>Letter spacing</span><input type=\"text\" id=\"iteLs\" inputmode=\"decimal\" value=\"0\"></label></div>\n<div class=\"row\"><label class=\"f\" style=\"flex:1\"><span>Move X</span><input type=\"text\" id=\"iteDx\" inputmode=\"numeric\" value=\"0\"></label><label class=\"f\" style=\"flex:1\"><span>Move Y</span><input type=\"text\" id=\"iteDy\" inputmode=\"numeric\" value=\"0\"></label><label class=\"f\" style=\"flex:1\"><span>Erase margin</span><input type=\"text\" id=\"iteEp\" inputmode=\"numeric\" value=\"3\"></label></div>\n<div class=\"row\"><label class=\"f\" style=\"flex:1\"><span>Background</span><select id=\"iteBgMode\"><option value=\"auto\">Match automatically</option><option value=\"pick\">Pick a colour</option></select></label><label class=\"f\"><span>&nbsp;</span><input type=\"color\" id=\"iteBg\"></label></div>\n<div class=\"row\"><button class=\"p\" id=\"iteApply\">Apply change</button></div>\n<p class=\"note\">Fonts are matched from the fonts on your device, so the match is close but not guaranteed. If you have the original font file, use “Use my own font file”.</p></details></div></div>\n<div class=\"view\" id=\"v-app\" hidden><h1>Get the Doxlio app</h1><p>The Doxlio app opens the same Doxlio website in its own window, so every new tool and guide we add shows up in the app automatically. Free to use — no sign-up required.</p><div class=\"card\" id=\"appBtns\"></div>\n<div class=\"card\"><h2 style=\"margin-top:0\">Why use the app?</h2><p>Faster access from your home screen, full-screen scanning with your camera, and quick sharing of your PDFs and images.</p></div></div>\n<div class=\"view\" id=\"v-tool\" hidden></div>\n<div class=\"view\" id=\"v-page\" hidden></div>\n<div id=\"seoBox\"></div>\n";})();
+/* Doxlio shared helpers: download toast, Blob downloads, CDN library loader */
+(function(){
+var LIBS={jspdf:'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js',pdflib:'https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js',tess:'https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js',pdfjs:'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',qr:'https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js',h2c:'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js'},cache={};
+var GLOBALS={jspdf:'jspdf',pdflib:'PDFLib',tess:'Tesseract',pdfjs:'pdfjsLib',qr:'qrcode',h2c:'html2canvas'};
+window.dxLib=function(k){
+ if(window[GLOBALS[k]])return Promise.resolve();
+ if(cache[k])return cache[k];
+ cache[k]=new Promise(function(res,rej){
+  var s=document.createElement('script');s.src=LIBS[k];
+  s.onload=function(){res()};
+  s.onerror=function(){cache[k]=null;rej(new Error('Could not load a required library. Check your internet connection and try again.'))};
+  document.head.appendChild(s);
+ });
+ return cache[k];
+};
+var toastTimer=null;
+window.dxToast=function(text,type){
+ var t=document.getElementById('dxToast');
+ if(!t){
+  t=document.createElement('div');t.id='dxToast';t.setAttribute('role','status');t.setAttribute('aria-live','polite');
+  document.body.appendChild(t);
+ }
+ t.className='dxToast '+(type==='err'?'err':'ok');
+ t.textContent=(type==='err'?'⚠ ':'✅ ')+text;
+ t.hidden=false;
+ clearTimeout(toastTimer);
+ toastTimer=setTimeout(function(){t.hidden=true},5200);
+};
+window.dxDownload=function(blob,name){
+ try{
+  if(!blob)throw new Error('No file was created.');
+  var url=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=url;a.download=name;a.rel='noopener';
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(url)},60000);
+  window.dxToast('File downloaded: '+name+' — check your Downloads folder.','ok');
+  return true;
+ }catch(e){
+  window.dxToast('Download failed: '+(e.message||e)+' Try “Open preview” and save from there.','err');
+  return false;
+ }
+};
+})();
+
+(function(){var s=document.getElementById('seo');if(s)s.parentNode.removeChild(s);document.getElementById('views').innerHTML="\n\n<div class=\"view\" id=\"v-home\">\n<div class=\"heroX\"><div class=\"hero\"><h1>Every document. One smart place.</h1><p>Scan, OCR, edit PDFs and build resumes and cover letters in your browser. Free to use — no sign-up required.</p>\n<input type=\"text\" id=\"hsearch\" placeholder=\"Search tools: pdf, scan, resume…\" aria-label=\"Search tools\" autocomplete=\"off\"><div class=\"row\" style=\"justify-content:inherit;margin-top:14px\"><a class=\"btn p\" href=\"/scanner/\">Scan a document</a><a class=\"btn\" href=\"/pdf-merge/\">Merge PDFs</a><a class=\"btn\" href=\"/resume/\">Build a resume</a></div></div><svg viewBox=\"0 0 520 400\" role=\"img\" aria-label=\"Illustration of a scanned document, PDF and image tools\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"hg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0a4cff\"/><stop offset=\"1\" stop-color=\"#5b21f5\"/></linearGradient><linearGradient id=\"hg2\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#dbe6ff\"/><stop offset=\"1\" stop-color=\"#e9defe\"/></linearGradient><filter id=\"sh\" x=\"-20%\" y=\"-20%\" width=\"140%\" height=\"150%\"><feDropShadow dx=\"0\" dy=\"10\" stdDeviation=\"10\" flood-color=\"#1d2a78\" flood-opacity=\".22\"/></filter></defs>\n<circle cx=\"270\" cy=\"200\" r=\"170\" fill=\"url(#hg2)\"/><circle cx=\"440\" cy=\"70\" r=\"26\" fill=\"#c9d8ff\"/><circle cx=\"60\" cy=\"330\" r=\"18\" fill=\"#e0d3ff\"/>\n<g filter=\"url(#sh)\"><rect x=\"120\" y=\"70\" width=\"210\" height=\"270\" rx=\"16\" fill=\"#fff\" transform=\"rotate(-9 225 205)\" stroke=\"#cfdaf7\"/><rect x=\"150\" y=\"60\" width=\"210\" height=\"270\" rx=\"16\" fill=\"#fff\" transform=\"rotate(5 255 195)\" stroke=\"#cfdaf7\"/></g>\n<g filter=\"url(#sh)\"><rect x=\"165\" y=\"55\" width=\"215\" height=\"285\" rx=\"16\" fill=\"#fff\"/></g>\n<rect x=\"165\" y=\"55\" width=\"215\" height=\"46\" rx=\"16\" fill=\"url(#hg)\"/><rect x=\"165\" y=\"85\" width=\"215\" height=\"16\" fill=\"url(#hg)\"/><circle cx=\"192\" cy=\"78\" r=\"9\" fill=\"#fff\" opacity=\".9\"/><rect x=\"210\" y=\"72\" width=\"90\" height=\"12\" rx=\"6\" fill=\"#fff\" opacity=\".9\"/>\n<rect x=\"188\" y=\"124\" width=\"150\" height=\"10\" rx=\"5\" fill=\"#c7d3f2\"/><rect x=\"188\" y=\"146\" width=\"168\" height=\"10\" rx=\"5\" fill=\"#dbe3f8\"/><rect x=\"188\" y=\"168\" width=\"130\" height=\"10\" rx=\"5\" fill=\"#dbe3f8\"/><rect x=\"188\" y=\"190\" width=\"160\" height=\"10\" rx=\"5\" fill=\"#dbe3f8\"/><rect x=\"188\" y=\"212\" width=\"110\" height=\"10\" rx=\"5\" fill=\"#dbe3f8\"/>\n<rect x=\"188\" y=\"244\" width=\"70\" height=\"52\" rx=\"8\" fill=\"#e8efff\"/><path d=\"M196 288l20-22 14 14 10-9 18 17z\" fill=\"#8aa7f5\"/><circle cx=\"244\" cy=\"258\" r=\"6\" fill=\"#ffd27a\"/>\n<g stroke=\"#1d4ed8\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M150 108v-30h30\"/><path d=\"M395 78h-30\"/><path d=\"M395 78v30\"/><path d=\"M150 320v30h30\"/><path d=\"M395 320v30h-30\"/></g>\n<rect x=\"140\" y=\"205\" width=\"260\" height=\"5\" rx=\"2.5\" fill=\"#06b6d4\" opacity=\".85\"/>\n<g filter=\"url(#sh)\"><rect x=\"372\" y=\"236\" width=\"104\" height=\"60\" rx=\"14\" fill=\"#fff\"/><rect x=\"384\" y=\"248\" width=\"40\" height=\"36\" rx=\"8\" fill=\"#e53935\"/><text x=\"404\" y=\"271\" font-family=\"Arial\" font-size=\"13\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">PDF</text><rect x=\"432\" y=\"254\" width=\"32\" height=\"8\" rx=\"4\" fill=\"#c7d3f2\"/><rect x=\"432\" y=\"270\" width=\"24\" height=\"8\" rx=\"4\" fill=\"#dbe3f8\"/></g>\n<g filter=\"url(#sh)\"><circle cx=\"118\" cy=\"270\" r=\"34\" fill=\"#fff\"/><circle cx=\"118\" cy=\"270\" r=\"22\" fill=\"url(#hg)\"/><path d=\"M107 271l8 8 14-16\" stroke=\"#fff\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>\n<g filter=\"url(#sh)\"><rect x=\"40\" y=\"110\" width=\"84\" height=\"44\" rx=\"12\" fill=\"#fff\"/><text x=\"82\" y=\"138\" font-family=\"Arial\" font-size=\"15\" font-weight=\"700\" fill=\"#1d4ed8\" text-anchor=\"middle\">OCR</text></g></svg></div>\n<div id=\"homeTools\"></div><div id=\"homeGuides\"></div>\n<h2>Why Doxlio</h2>\n<div class=\"why\"><div class=\"card\"><h3>Private by design</h3><p>Files are processed on your device and are not uploaded to a Doxlio server.</p></div><div class=\"card\"><h3>No account</h3><p>Open a tool and use it. Nothing to sign up for.</p></div><div class=\"card\"><h3>Real processing</h3><p>The scanner warps real pixels, OCR uses Tesseract, PDFs are edited with pdf-lib.</p></div></div>\n<h2>How it works</h2><div class=\"steps\"><div class=\"card\"><b class=\"n\">1</b><h3>Pick a tool</h3><p>Scan, OCR, edit PDFs, convert images or build a resume.</p></div><div class=\"card\"><b class=\"n\">2</b><h3>Add your file</h3><p>Use the camera or choose a file. It is processed in your browser.</p></div><div class=\"card\"><b class=\"n\">3</b><h3>Download</h3><p>Save the result. Closing the page discards your work; Doxlio keeps nothing.</p></div></div><h2>What is Doxlio?</h2><div class=\"card\"><p><b>Doxlio</b> is a free online toolkit for everyday documents: scan with your phone, extract text with OCR, merge, split and convert PDFs, edit text in images, and build resumes and cover letters. The name joins <b>“Dox”</b>, short for documents, with <b>“folio”</b>, an old word for a page or sheet. Free to use — no sign-up required, and your files are processed in your browser.</p></div><h2>Frequently asked questions</h2><div id=\"faq\"></div>\n</div>\n\n<div class=\"view\" id=\"v-scanner\" hidden>\n<h1>📷 Document Scanner</h1><p>Camera or upload, four-corner crop, perspective correction, filters and multi-page PDF. Free to use — no sign-up required. <span id=\"cvst\"></span></p>\n<section id=\"s-home\" class=\"card\">\n<h2>Scan a document</h2>\n<p>Everything is processed on your device. Nothing is uploaded.</p>\n<div class=\"row\">\n<button class=\"p\" id=\"bCam\">Open camera</button>\n<label class=\"btn\" style=\"display:inline-block\">Upload image<input id=\"file\" type=\"file\" accept=\"image/jpeg,image/png,image/webp\" multiple hidden></label>\n</div>\n</section>\n\n<section id=\"s-cam\" class=\"card\" hidden>\n<div class=\"stage\"><video id=\"vid\" playsinline muted autoplay></video></div>\n<div class=\"row\"><button class=\"p\" id=\"bShot\">Capture</button><button id=\"bFlip\">Switch camera</button><button id=\"bCamX\">Close</button></div>\n</section>\n\n<section id=\"s-crop\" class=\"card\" hidden>\n<h2>Adjust the crop</h2><p>Drag any of the 8 handles: 4 corners and 4 edge midpoints.</p>\n<div class=\"stage\" id=\"cropStage\"><canvas id=\"cc\"></canvas><canvas id=\"ov\"></canvas><div class=\"scan\" id=\"scanA\"><i></i></div></div>\n<div class=\"row\"><button id=\"bAuto\">Auto detect</button><button id=\"bReset\">Reset crop</button><button class=\"p\" id=\"bScan\">Scan</button><button id=\"bCropX\">Cancel</button></div>\n</section>\n\n<section id=\"s-ed\" class=\"card\" hidden>\n<div class=\"row\"><b id=\"pgl\"></b></div>\n<div class=\"stage\"><canvas id=\"pc\"></canvas></div>\n<div class=\"row\" id=\"filters\"></div>\n<div style=\"display:grid;gap:6px;max-width:480px\">\n<label class=\"sl\">Brightness<input type=\"range\" id=\"rb\" min=\"-100\" max=\"100\" value=\"0\"><span id=\"vb\">0</span></label>\n<label class=\"sl\">Contrast<input type=\"range\" id=\"rc\" min=\"-50\" max=\"100\" value=\"0\"><span id=\"vc\">0</span></label>\n<label class=\"sl\">Sharpness<input type=\"range\" id=\"rs\" min=\"0\" max=\"100\" value=\"0\"><span id=\"vs\">0</span></label>\n</div>\n<div class=\"row\">\n<button id=\"bL\">⟲ Rotate left</button><button id=\"bR\">Rotate right ⟳</button>\n<button id=\"bBA\">Hold: before</button><button id=\"bRst\">Reset filters</button>\n<button id=\"bRe\">Re-crop</button><button id=\"bMl\">◀ Move</button><button id=\"bMr\">Move ▶</button><button id=\"bDel\">Delete</button>\n</div>\n<div class=\"thumbs\" id=\"th\"></div>\n<div class=\"row\"><button id=\"bAdd\">+ Add page</button><button id=\"bPrev\">Preview document</button><button id=\"bOcr\">Extract text (OCR)</button><button id=\"bJpg\">Download JPG</button><button class=\"p\" id=\"bPdf\">Download PDF</button></div>\n</section>\n\n</div>\n\n<div class=\"view\" id=\"v-ocr\" hidden>\n<h1>🔎 Image to Text (OCR)</h1><p>Real text recognition with Tesseract. Free to use — no sign-up required. Images stay on your device; language data downloads on first use.</p>\n<div class=\"card\"><div class=\"row\"><label class=\"btn p\">Choose image<input type=\"file\" id=\"ocrFile\" accept=\"image/jpeg,image/png,image/webp\" hidden></label><select id=\"ocrLang\" aria-label=\"Language\" style=\"width:auto\"></select><button class=\"p\" id=\"ocrRun\">Extract text</button></div>\n<img id=\"ocrPrev\" alt=\"Image to read\" hidden style=\"max-width:100%;max-height:260px;border-radius:10px;margin:8px 0\">\n<label class=\"f\"><span>Extracted text (editable)</span><textarea id=\"ocrOut\" rows=\"12\" dir=\"ltr\"></textarea></label>\n<div class=\"row\"><button id=\"ocrCopy\">Copy</button><button id=\"ocrTxt\">Download TXT</button><button id=\"ocrDoc\">Export to Word (.doc)</button></div></div>\n</div>\n\n<div class=\"view\" id=\"v-resume\" hidden>\n<h1>📄 Resume / CV Builder</h1><p>Edit on the left, see the A4 page live. Free to use — no sign-up required. Sample content is filled in; replace it or press “Clear sample data”.</p>\n<div class=\"two\"><div class=\"card\"><div class=\"row\"><button id=\"rvPrint\">🖨 Print</button><button class=\"p\" id=\"rvPdf\">⬇ Save PDF</button><button id=\"rvImg\">🖼 Save Image</button></div><div class=\"row\"><button id=\"rvClear\">Clear sample data</button></div><div id=\"rvForm\"></div></div><div class=\"pvbox\" id=\"rvBox\"><div id=\"rvWrap\"></div></div></div>\n</div>\n\n<div class=\"view\" id=\"v-cover\" hidden>\n<h1>✉️ Cover Letter Builder</h1><p>Fill in the details, edit the letter and print or save as PDF. Free to use — no sign-up required.</p>\n<div class=\"two\"><div class=\"card\"><div class=\"row\"><button id=\"clPrint\">🖨 Print</button><button class=\"p\" id=\"clPdf\">⬇ Save PDF</button><button id=\"clImg\">🖼 Save Image</button></div><div class=\"row\"><button id=\"clClear\">Clear sample data</button></div><div id=\"clForm\"></div></div><div class=\"pvbox\"><div id=\"clWrap\"></div></div></div>\n</div>\n\n<div class=\"view\" id=\"v-ai\" hidden><h1 id=\"aiH\"></h1><p>Runs through the Doxlio server using a server-side API key. Your text is sent to the AI provider to produce the result and is not stored by Doxlio. Free to use — no sign-up required.</p>\n<div class=\"card\"><div class=\"row\"><label class=\"btn\">Load .txt file<input type=\"file\" id=\"aiFile\" accept=\".txt,.md,text/plain\" hidden></label><span id=\"aiO\" style=\"min-width:160px\"></span></div>\n<label class=\"f\"><span>Your text (max 20,000 characters)</span><textarea id=\"aiIn\" rows=\"9\"></textarea></label>\n<label class=\"f\" id=\"aiX\"><span id=\"aiXl\"></span><textarea id=\"aiX2\" rows=\"5\"></textarea></label>\n<div class=\"row\"><button class=\"p\" id=\"aiRun\">Run</button></div>\n<label class=\"f\"><span>Result</span><textarea id=\"aiOut\" rows=\"12\"></textarea></label><div class=\"row\"><button id=\"aiCopy\">Copy</button></div></div></div>\n<div class=\"view\" id=\"v-text\" hidden><h1 id=\"txH\"></h1><p id=\"txD\"></p><div class=\"card\"><label class=\"f\"><span>Your text</span><textarea id=\"txIn\" rows=\"10\"></textarea></label>\n<div id=\"csP\" class=\"cs\"><button data-c=\"up\">UPPERCASE</button><button data-c=\"low\">lowercase</button><button data-c=\"title\">Title Case</button><button data-c=\"sent\">Sentence case</button><button data-c=\"trim\">Remove extra spaces</button><button data-c=\"copy\" class=\"p\">Copy</button><button data-c=\"clear\">Clear</button></div>\n<div id=\"wcP\"><div id=\"wcS\"></div></div></div></div>\n<div class=\"view\" id=\"v-contact\" hidden>\n<div class=\"ctBan\"><h1>Get in Touch</h1><p>Questions, feedback, tool ideas or business enquiries? Send us a message and we will reply by email. We welcome support requests, suggestions and partnership enquiries.</p></div>\n<div class=\"ctWrap\"><aside class=\"ctSide\"><svg viewBox=\"0 0 160 110\" role=\"img\" aria-label=\"Message sent illustration\"><rect x=\"12\" y=\"10\" width=\"104\" height=\"72\" rx=\"10\" fill=\"#fff\" stroke=\"#c7d3f2\"/><rect x=\"26\" y=\"26\" width=\"52\" height=\"8\" rx=\"4\" fill=\"#1d4ed8\"/><rect x=\"26\" y=\"42\" width=\"76\" height=\"6\" rx=\"3\" fill=\"#c7d3f2\"/><rect x=\"26\" y=\"54\" width=\"60\" height=\"6\" rx=\"3\" fill=\"#dbe3f8\"/><rect x=\"26\" y=\"66\" width=\"30\" height=\"8\" rx=\"4\" fill=\"#5b21f5\"/><circle cx=\"122\" cy=\"26\" r=\"14\" fill=\"#c8f0d8\"/><path d=\"M114 26l6 6 10-12\" stroke=\"#1b9a55\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M100 92l18 12 32-30\" stroke=\"#1d4ed8\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n<h2>We welcome useful feedback</h2><p>To help us understand an issue, include the tool name, what you expected to happen, what happened instead, and your device and browser.</p><p><b>Privacy tip:</b> do not send passwords, payment card details, ID numbers or other sensitive information in this form.</p><p><a href=\"/privacy/\">Read our Privacy Policy →</a></p><p id=\"ctMail\"></p></aside>\n<form id=\"ctForm\" class=\"ctFormBox\" novalidate autocomplete=\"on\"><h2>Send us a message</h2><p>All fields are required.</p><div id=\"ctNote\"></div>\n<div class=\"hp\" aria-hidden=\"true\"><label>Leave this field empty<input type=\"text\" name=\"_gotcha\" tabindex=\"-1\" autocomplete=\"off\"></label></div>\n<label class=\"f\" for=\"ctName\"><span>Full name</span><input type=\"text\" id=\"ctName\" name=\"name\" autocomplete=\"name\" maxlength=\"100\" required aria-describedby=\"eName\"></label><div class=\"fe\" id=\"eName\" role=\"alert\"></div>\n<label class=\"f\" for=\"ctEmail\"><span>Email address</span><input type=\"text\" id=\"ctEmail\" name=\"email\" inputmode=\"email\" autocomplete=\"email\" maxlength=\"254\" required aria-describedby=\"eEmail\"></label><div class=\"fe\" id=\"eEmail\" role=\"alert\"></div>\n<label class=\"f\" for=\"ctSubject\"><span>Subject</span><select id=\"ctSubject\" name=\"subject\" required aria-describedby=\"eSubject\"><option value=\"\">Select a subject</option><option>Tool not working (bug report)</option><option>Tool idea / feature request</option><option>General feedback</option><option>Business enquiry</option><option>Other</option></select></label><div class=\"fe\" id=\"eSubject\" role=\"alert\"></div>\n<label class=\"f\" for=\"ctMessage\"><span>Message</span><textarea id=\"ctMessage\" name=\"message\" rows=\"6\" maxlength=\"5000\" required placeholder=\"Describe your question or feedback…\" aria-describedby=\"eMessage\"></textarea></label><div class=\"fe\" id=\"eMessage\" role=\"alert\"></div>\n<button class=\"p\" id=\"ctBtn\" type=\"submit\">Submit Message</button><div id=\"ctMsg\" role=\"status\" aria-live=\"polite\" style=\"margin-top:8px\"></div>\n<div class=\"tips\"><b>What to include:</b><ul><li>Tool name and page URL</li><li>Steps to reproduce a bug</li><li>Device and browser, if relevant</li></ul></div></form></div></div>\n<div class=\"view\" id=\"v-ite\" hidden><h1>✏️ Edit Text in Image</h1>\n<p>Upload an image and Doxlio scans the text automatically. Tap any text on the image and edit it right there, then save. Font, size and colour are matched automatically. Free to use — no sign-up required. Everything runs on your device.</p>\n<p class=\"note\">Use this only on images you own or have permission to edit. Do not use it to alter IDs, certificates, receipts or other documents in order to mislead anyone.</p>\n<div class=\"card\"><div class=\"row\"><select id=\"iteLang\" style=\"width:auto\" aria-label=\"Text language\"></select><label class=\"btn p\">Choose image<input type=\"file\" id=\"iteFile\" accept=\"image/jpeg,image/png,image/webp\" hidden></label><button id=\"iteScan\" disabled>Re-scan text</button></div>\n<div class=\"row\"><select id=\"iteMode\" style=\"width:auto\" aria-label=\"Edit mode\"><option value=\"line\">Edit whole lines</option><option value=\"word\">Edit single words</option><option value=\"manual\">Draw an area manually</option></select><select id=\"iteZoom\" style=\"width:auto\" aria-label=\"Zoom\"><option value=\"1\">Zoom 100%</option><option value=\"1.5\">Zoom 150%</option><option value=\"2\">Zoom 200%</option><option value=\"3\">Zoom 300%</option></select></div>\n<div class=\"row\"><button id=\"iteUndo\">Undo</button><button id=\"iteReset\">Reset image</button><button class=\"p\" id=\"iteDlPng\">Save PNG</button><button id=\"iteDlJpg\">Save JPG</button></div>\n<div id=\"iteSt\" class=\"note\" role=\"status\"></div>\n<div class=\"pvbox\" id=\"iteBox\" style=\"overflow:auto\"><div id=\"iteStage\" style=\"position:relative;width:100%\"><canvas id=\"iteCv\" width=\"10\" height=\"10\" style=\"display:block;width:100%;height:auto\"></canvas><canvas id=\"iteOv\" width=\"10\" height=\"10\" style=\"position:absolute;left:0;top:0;width:100%;height:100%\"></canvas>\n<div id=\"iteBusy\" class=\"iteBusy\" hidden><span class=\"spin\"></span><b id=\"iteBusyT\">Doxlio is analyzing the text…</b></div>\n<input type=\"text\" id=\"iteInline\" class=\"iteInline\" hidden aria-label=\"Edit text\" autocomplete=\"off\">\n<div id=\"iteBar\" class=\"iteBar\" hidden><button class=\"p\" id=\"iteInOk\" aria-label=\"Done\">✔</button><button id=\"iteDel\" aria-label=\"Delete text\">🗑</button><button id=\"iteStyle\" aria-label=\"Font, size and colour\">⚙</button><button id=\"iteInNo\" aria-label=\"Cancel\">✕</button></div></div></div>\n<details id=\"itePanel\" hidden><summary>More options: font, size, colour, position</summary><label class=\"f\"><span>New text (shown in the chosen font)</span><textarea id=\"iteText\" rows=\"2\"></textarea></label>\n<div id=\"iteTop\" class=\"cs\"></div><label class=\"f\"><span>Font (matched automatically)</span><select id=\"iteFont\"></select></label><button id=\"iteMoreFonts\" style=\"margin:4px 0\">Find a closer font (load more fonts)</button><label class=\"btn\" style=\"margin:4px 0\">Use my own font file<input type=\"file\" id=\"iteFontFile\" accept=\".ttf,.otf,.woff,.woff2\" hidden></label>\n<div class=\"row\"><label class=\"f\" style=\"flex:1\"><span>Size (px)</span><input type=\"text\" id=\"iteSize\" inputmode=\"numeric\"></label><label class=\"f\" style=\"flex:1\"><span>Colour</span><input type=\"color\" id=\"iteColor\"></label></div>\n<div class=\"row\"><label class=\"chk\"><input type=\"checkbox\" id=\"iteBold\"> Bold</label><label class=\"chk\"><input type=\"checkbox\" id=\"iteItalic\"> Italic</label></div>\n<div class=\"row\"><label class=\"f\" style=\"flex:1\"><span>Alignment</span><select id=\"iteAlign\"><option value=\"left\">Left</option><option value=\"center\">Centre</option><option value=\"right\">Right</option></select></label><label class=\"f\" style=\"flex:1\"><span>Letter spacing</span><input type=\"text\" id=\"iteLs\" inputmode=\"decimal\" value=\"0\"></label></div>\n<div class=\"row\"><label class=\"f\" style=\"flex:1\"><span>Move X</span><input type=\"text\" id=\"iteDx\" inputmode=\"numeric\" value=\"0\"></label><label class=\"f\" style=\"flex:1\"><span>Move Y</span><input type=\"text\" id=\"iteDy\" inputmode=\"numeric\" value=\"0\"></label><label class=\"f\" style=\"flex:1\"><span>Erase margin</span><input type=\"text\" id=\"iteEp\" inputmode=\"numeric\" value=\"3\"></label></div>\n<div class=\"row\"><label class=\"f\" style=\"flex:1\"><span>Background</span><select id=\"iteBgMode\"><option value=\"auto\">Match automatically</option><option value=\"pick\">Pick a colour</option></select></label><label class=\"f\"><span>&nbsp;</span><input type=\"color\" id=\"iteBg\"></label></div>\n<div class=\"row\"><button class=\"p\" id=\"iteApply\">Apply change</button></div>\n<p class=\"note\">Fonts are matched from the fonts on your device, so the match is close but not guaranteed. If you have the original font file, use “Use my own font file”.</p></details></div></div>\n<div class=\"view\" id=\"v-tool\" hidden></div>\n<div class=\"view\" id=\"v-page\" hidden></div>\n<div id=\"seoBox\"></div>\n";})();
 (function(){
 var $=function(i){return document.getElementById(i)};
 var pages=[],cur=-1,editIdx=-1,stream=null,facing='environment',cvReady=false;
@@ -7,15 +51,31 @@ function msg(t,c){var m=$('msg');m.textContent=t||'';m.className=c||''}
 function show(id){['s-home','s-cam','s-crop','s-ed'].forEach(function(s){$(s).hidden=(s!==id)})}
 function cnv(w,h){var c=document.createElement('canvas');c.width=w;c.height=h;return c}
 
-window.loadCV=function(){if(window.__cvl)return;window.__cvl=1;$('cvst').textContent='Edge detection: built-in detector ready (OpenCV loading…)';
- var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@techstark/opencv-js@4.9.0-release.3/dist/opencv.js';
- s.onerror=function(){$('cvst').textContent='Edge detection: built-in detector'};
- s.onload=function(){var n=0,t=setInterval(function(){n++;try{if(typeof cv!=='undefined'){
-   if(cv.Mat){cvReady=true;$('cvst').textContent='Edge detection: OpenCV + built-in detector';clearInterval(t);return}
-   if(cv instanceof Promise&&!cv.__h){cv.__h=1;cv.then(function(m){if(m&&m.Mat)window.cv=m},function(){})}
-   if(!(cv instanceof Promise)&&!cv.__r){cv.__r=1;cv.onRuntimeInitialized=function(){cvReady=!!(window.cv&&window.cv.Mat)}}}}catch(e){}
-  if(n>240)clearInterval(t)},250)};
- document.head.appendChild(s)};
+window.loadCV=function(){
+ if(window.__cvl)return;window.__cvl=1;
+ var st=$('cvst'),done=false;
+ function set(t){if(st)st.textContent=t}
+ function ok(){if(done)return;done=true;cvReady=true;set('Edge detection: OpenCV + built-in detector')}
+ function fallback(){if(done)return;done=true;set('Edge detection: built-in detector')}
+ set('Edge detection: built-in detector ready (OpenCV loading…)');
+ var s=document.createElement('script');
+ s.src='https://cdn.jsdelivr.net/npm/@techstark/opencv-js@4.9.0-release.3/dist/opencv.js';
+ s.onerror=fallback;
+ s.onload=function(){
+  var n=0,t=setInterval(function(){
+   n++;
+   try{
+    if(typeof cv!=='undefined'){
+     if(cv.Mat){clearInterval(t);ok();return}
+     if(cv instanceof Promise&&!cv.__h){cv.__h=1;cv.then(function(m){if(m&&m.Mat){window.cv=m;ok()}},function(){fallback()})}
+     if(!(cv instanceof Promise)&&!cv.__r){cv.__r=1;cv.onRuntimeInitialized=function(){if(window.cv&&window.cv.Mat)ok();else fallback()}}
+    }
+   }catch(e){}
+   if(n>240){clearInterval(t);fallback()}
+  },250);
+ };
+ document.head.appendChild(s);
+};
 
 /* Input */
 var MAXIN=2400,TYPES=['image/jpeg','image/png','image/webp'];
@@ -232,23 +292,42 @@ $('bAdd').onclick=function(){editIdx=-1;show('s-home')};
 $('bRe').onclick=function(){editIdx=cur;startCrop(pages[cur].orig,pages[cur].corners.map(function(a){return a.slice()}))};
 
 /* Export */
-function jpeg(p){return render(p,0).toDataURL('image/jpeg',.93)}
-function dl(url,name){var a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove()}
-$('bJpg').onclick=function(){if(cur>=0){dl(jpeg(pages[cur]),'doxlio-page-'+(cur+1)+'.jpg');msg('JPG downloaded.','ok')}};
-$('bPdf').onclick=function(){
+function canvasBlob(c,type,q){return new Promise(function(r){c.toBlob(function(b){r(b)},type,q)})}
+$('bJpg').onclick=async function(){
+ if(cur<0)return;
+ var btn=this;btn.disabled=true;
+ try{
+  var blob=await canvasBlob(render(pages[cur],0),'image/jpeg',.93);
+  if(!blob)throw new Error('Could not create the JPG image.');
+  if(window.dxDownload(blob,'doxlio-page-'+(cur+1)+'.jpg'))msg('JPG downloaded.','ok');
+ }catch(e){msg('JPG export failed: '+e.message+' Try Preview document instead.','err');window.dxToast('JPG export failed: '+e.message,'err')}
+ btn.disabled=false;
+};
+$('bPdf').onclick=async function(){
  if(!pages.length)return;
- if(!(window.jspdf&&window.jspdf.jsPDF)){msg('PDF library failed to load. Check your connection and reload.','err');return}
- msg('Building PDF…');
- setTimeout(function(){try{
+ var btn=this;btn.disabled=true;msg('Building PDF…');
+ try{
+  await window.dxLib('jspdf');
+  if(!(window.jspdf&&window.jspdf.jsPDF))throw new Error('PDF library failed to load. Check your connection and try again.');
   var J=window.jspdf.jsPDF,pdf=null;
-  pages.forEach(function(p,i){var c=render(p,0),o=c.width>c.height?'l':'p',w=210,h=297;if(o==='l'){w=297;h=210}
+  for(var i=0;i<pages.length;i++){
+   var c=render(pages[i],0),o=c.width>c.height?'l':'p',w=o==='l'?297:210,h=o==='l'?210:297;
    if(!pdf)pdf=new J({orientation:o,unit:'mm',format:'a4',compress:true});else pdf.addPage('a4',o);
    var k=Math.min(w/c.width,h/c.height),iw=c.width*k,ih=c.height*k;
-   pdf.addImage(c.toDataURL('image/jpeg',.93),'JPEG',(w-iw)/2,(h-ih)/2,iw,ih,undefined,'FAST')});
-  pdf.save('doxlio-scan.pdf');msg('PDF downloaded ('+pages.length+' page'+(pages.length>1?'s':'')+').','ok');
- }catch(e){msg('PDF export failed: '+e.message,'err')}},30);
+   var blob=await canvasBlob(c,'image/jpeg',.93);
+   if(!blob)throw new Error('Could not create page '+(i+1)+'.');
+   var dataUrl=await new Promise(function(res,rej){var fr=new FileReader();fr.onload=function(){res(fr.result)};fr.onerror=rej;fr.readAsDataURL(blob)});
+   pdf.addImage(dataUrl,'JPEG',(w-iw)/2,(h-ih)/2,iw,ih,undefined,'FAST');
+  }
+  var out=pdf.output('blob');
+  if(window.dxDownload(out,'doxlio-scan.pdf'))msg('PDF downloaded ('+pages.length+' page'+(pages.length>1?'s':'')+').','ok');
+ }catch(e){
+  msg('PDF export failed: '+e.message+' Try Preview document, or download pages as JPG.','err');
+  window.dxToast('PDF export failed: '+e.message,'err');
+ }
+ btn.disabled=false;
 };
-$('bPrev').onclick=function(){$('pvi').innerHTML='';pages.forEach(function(p,i){var im=new Image();im.src=jpeg(p);im.alt='Page '+(i+1);$('pvi').appendChild(im)});$('pv').style.display='block'};
+$('bPrev').onclick=function(){$('pvi').innerHTML='';pages.forEach(function(p,i){var im=new Image();im.src=render(p,0).toDataURL('image/jpeg',.85);im.alt='Page '+(i+1);$('pvi').appendChild(im)});$('pv').style.display='block'};
 window.__scanCanvas=function(){return cur>=0?render(pages[cur],0):null};
 $('pvx').onclick=function(){$('pv').style.display='none'};
 })();
@@ -258,9 +337,8 @@ $('pvx').onclick=function(){$('pv').style.display='none'};
 var $=function(i){return document.getElementById(i)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function say(t,c){var m=$('msg');m.textContent=t||'';m.className=c||''}
-var LIB={jspdf:'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js',pdflib:'https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js',tess:'https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js',pdfjs:'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',qr:'https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js',h2c:'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js'},loaded={};
-function lib(k){if(loaded[k])return loaded[k];loaded[k]=new Promise(function(res,rej){var s=document.createElement('script');s.src=LIB[k];s.onload=res;s.onerror=function(){loaded[k]=null;rej(new Error('Could not load a required library. Check your internet connection and reload the page.'))};document.head.appendChild(s)});return loaded[k]}
-function dl(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove()}
+function lib(k){return window.dxLib(k)}
+function dl(blob,name){return window.dxDownload(blob,name)}
 function readBuf(f){return new Promise(function(r,j){var fr=new FileReader();fr.onload=function(){r(fr.result)};fr.onerror=function(){j(new Error('Could not read '+f.name))};fr.readAsArrayBuffer(f)})}
 function loadImg(f){return new Promise(function(r,j){var i=new Image();i.onload=function(){r(i)};i.onerror=function(){j(new Error('Could not read image '+f.name))};i.src=URL.createObjectURL(f)})}
 var API={ai:false,convert:false};if(!window.DX_STATIC)fetch('/api/health').then(function(r){return r.json()}).then(function(j){API=j}).catch(function(){});
@@ -276,9 +354,12 @@ var T=[
 ['pdf-split','Split PDF','Split by page ranges or into single pages.','PDF','✂️'],
 ['pdf-extract','Extract PDF pages','Keep only the pages you choose.','PDF','📑'],
 ['pdf-delete','Delete PDF pages','Remove unwanted pages.','PDF','🗑️'],
-['pdf-rotate','Rotate PDF','Rotate all or selected pages.','PDF','🔄'],
+['pdf-rotate','Rotate PDF','Rotate pages with arrow controls and thumbnail previews.','PDF','🔄'],
 ['pdf-reorder','Reorder PDF pages','Set a new page order.','PDF','↕️'],
-['pdf-watermark','Add watermark','Diagonal text watermark on every page.','PDF','💧'],
+['pdf-watermark','Add watermark','Add text watermark and move it anywhere on the page. Urdu/Arabic supported.','PDF','💧'],
+['pdf-crop','Crop PDF','Trim margins from every page with a live preview.','PDF','✂️'],
+['pdf-compress','Compress PDF','Make scanned and photo PDFs smaller for email and uploads.','PDF','🗜️'],
+['pdf-sign','Sign PDF','Draw or type your signature and place it on a page.','PDF','✍️'],
 ['pdf-numbers','Add page numbers','Number the pages of a PDF.','PDF','#️⃣'],
 ['img-pdf','JPG / PNG to PDF','Turn images into one PDF.','PDF','🖼️'],
 ['text-pdf','Text to PDF','Turn typed text into a PDF.','PDF','📝'],
@@ -309,25 +390,59 @@ var T=[
 if(window.DX_STATIC)T=T.filter(function(t){return t[3]!=='AI'&&t[3]!=='Convert'});
 function inT(r){return T.some(function(t){return t[0]===r})}
 var PAGES={
-about:['About Doxlio','<b>Doxlio</b> is a free online toolkit for everyday documents: scan with your phone camera, extract text with OCR, merge, split and convert PDFs and images, edit text in images, and build resumes and cover letters. Files are processed in your browser on your own device, and no account is needed.</p><h2>What does “Doxlio” mean?</h2><p>The name joins <b>“Dox”</b>, a common short form of documents, with <b>“folio”</b>, an old word for a page or sheet of paper. Together: every document, one smart place.'],
-privacy:['Privacy Policy','Scanner, OCR, PDF, resume and cover letter tools run locally in your browser. Your files are not uploaded to a Doxlio server and Doxlio does not store them. Closing or reloading the page discards your work, and nothing is deleted from your device automatically. If you send a message through the contact form, your name, email address and message are sent to our form provider (Formspree) and delivered to our inbox; please do not include sensitive information. Some libraries (PDF, OCR) and OCR language data are downloaded from public CDNs when you use a tool, so those hosts can see your IP address. This is not a guarantee of absolute security.'],
-terms:['Terms of Service','Doxlio is provided as is, without warranty. You are responsible for the documents you process and for having the right to use them. Check results before relying on them. Do not use editing tools to alter identity documents, certificates, receipts or any other document in order to mislead or defraud anyone.']
+about:['About Doxlio','<p><b>Doxlio</b> is a free online toolkit for everyday documents: scan with your phone camera, extract text with OCR, merge, split, rotate, crop, compress and sign PDFs, add watermarks, work with images, and build resumes and cover letters. Files are processed in your browser on your own device, and no account is needed.</p><h2>What does “Doxlio” mean?</h2><p>The name joins <b>“Dox”</b>, a common short form of documents, with <b>“folio”</b>, an old word for a page or sheet of paper. Together: every document, one smart place.</p><h2>How it works</h2><p>Pick a tool, add your file, adjust the options and download the result. The scanner straightens real photos, OCR reads printed text in several languages including Urdu and Arabic, and PDF tools edit files on your device. Closing the page discards your work.</p><h2>Start with popular tools</h2><p><a href="/scanner/">Document Scanner</a> · <a href="/ocr/">Image to Text (OCR)</a> · <a href="/pdf-tools/">All PDF tools</a> · <a href="/pdf-compress/">Compress PDF</a> · <a href="/resume/">Resume Builder</a> · <a href="/blog/">Guides</a></p><h2>Feedback</h2><p>Found a bug or want a tool? Please tell us through the <a href="/contact/">contact page</a>, including the tool name and what happened.</p>'],
+privacy:['Privacy Policy','<p><b>Your files stay on your device.</b> The scanner, OCR, PDF, image, resume and cover letter tools run locally in your browser. Your documents and images are not uploaded to a Doxlio server, and Doxlio does not store them. Closing or reloading the page discards your work; nothing is deleted from your device automatically.</p><h2>Libraries and downloads</h2><p>Some code libraries (for PDF, OCR, edge detection and fonts) and OCR language data are downloaded from public content-delivery networks when you use a tool. Those hosts can see your IP address and browser information, as with any website resource. Your file contents are not sent to them by Doxlio.</p><h2>Contact form</h2><p>If you send a message through the contact form, your name, email address and message are sent to our form provider (Formspree) and delivered to our inbox so we can reply. Please do not include passwords, payment details, ID numbers or other sensitive information.</p><h2>Accounts, analytics and ads</h2><p>Doxlio currently has no user accounts, no analytics and no advertising. If that changes, this page will be updated.</p><h2>Browser storage</h2><p>Your browser may cache Doxlio’s own pages and code so the site loads faster and can open offline. Cached site files are not your documents. You can clear them at any time in your browser settings.</p><h2>Security note</h2><p>On-device processing reduces exposure, but it is not a guarantee of absolute security. Your device, browser and downloaded files still matter: close the page on shared devices and delete files you no longer need.</p>'],
+terms:['Terms of Service','<p>Doxlio is provided free of charge, as is, without warranty of any kind. Tools may be changed or removed at any time.</p><h2>Your responsibility</h2><p>You are responsible for the documents you process, for having the right to use them, and for checking results before relying on them. Keep your original files; some tools (for example compression) change how a document is stored.</p><h2>Honest use</h2><p>Do not use editing tools to alter identity documents, certificates, receipts, tickets or any other document in order to mislead or defraud anyone. Only sign with your own signature, and only documents you have read and agree with.</p><h2>Signatures</h2><p>The Sign PDF tool places a visual picture of a signature. It is not a certified digital signature and does not prove identity or detect later changes.</p><h2>Availability</h2><p>Some libraries load from public networks, so tools need an internet connection the first time they are used. Large files are processed by your device and may be slow or fail on low-memory phones.</p>']
 };
 var TITLE={home:'Doxlio – Free Document Scanner, PDF & OCR Tools'};
 T.forEach(function(t){TITLE[t[0]]=t[1]+' – Doxlio (free, no sign-up)'});
 for(var pk in PAGES)TITLE[pk]=PAGES[pk][0]+' – Doxlio';
-TITLE.blog='Guides – Doxlio';TITLE.app='Get the Doxlio app – Android and iPhone';TITLE.contact='Contact Doxlio – support, feedback and business enquiries';
+TITLE.blog='Guides – Doxlio';TITLE['pdf-tools']='PDF Tools – Doxlio (free, no sign-up)';TITLE.contact='Contact Doxlio – support, feedback and business enquiries';
 
 /* ---------- Home ---------- */
 var CATS={Scan:'Document scanner',OCR:'OCR and text extraction',PDF:'PDF tools',Image:'Image tools',Text:'Text tools',Convert:'Office conversion (needs the Doxlio server)',AI:'AI tools (needs the Doxlio server and an API key)',Career:'Resume and cover letter',Productivity:'Productivity'};
-function card(t){return '<a class="tc" href="#/'+t[0]+'"><span class="ic">'+t[4]+'</span><b>'+esc(t[1])+'</b><small>'+esc(t[2])+'</small></a>'}
+
+var KW={scanner:'scan camera document photo',ocr:'image to text extract urdu arabic hindi',resume:'cv curriculum vitae job',cover:'letter job application',
+'pdf-merge':'join combine pdf','pdf-split':'divide separate pages','pdf-extract':'keep pages','pdf-delete':'remove pages','pdf-rotate':'turn sideways upside down angle arrows',
+'pdf-reorder':'order arrange pages','pdf-watermark':'stamp confidential draft urdu arabic position','pdf-numbers':'page numbers numbering',
+'pdf-crop':'trim margins cut edges','pdf-compress':'shrink reduce smaller size email upload','pdf-sign':'signature sign name draw',
+'img-pdf':'jpg png image to pdf','text-pdf':'text to pdf','img-convert':'jpg png webp convert','img-resize':'size dimensions pixels',
+'img-compress':'shrink image smaller','img-text-edit':'edit text image change name date','qr':'qr code link barcode',
+'pdf-jpg':'pdf to image jpg pages','pdf-text':'pdf to text extract ocr','wordcount':'words characters count reading time',case:'uppercase lowercase title sentence'};
+var SYN={shrink:['compress'],reduce:['compress'],smaller:['compress'],cv:['resume'],curriculum:['resume'],vitae:['resume'],
+photo:['image','scan'],picture:['image'],sign:['sign','signature'],signature:['sign'],trim:['crop'],turn:['rotate'],sideways:['rotate'],
+join:['merge','combine'],combine:['merge'],stamp:['watermark'],remove:['delete'],barcode:['qr'],code:['qr'],count:['wordcount'],files:['pdf','file'],file:['pdf'],document:['pdf','scan'],documents:['pdf','scan']};
+function toolHay(t){return (t[0]+' '+t[1]+' '+t[2]+' '+t[3]+' '+(KW[t[0]]||'')).toLowerCase()}
+function tokenHit(tok,hay){
+ if(hay.indexOf(tok)>=0)return true;
+ var ex=SYN[tok]||[];
+ return ex.some(function(x){return hay.indexOf(x)>=0});
+}
+function toolMatch(t,q){
+ var toks=String(q||'').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+ if(!toks.length)return true;
+ var hay=toolHay(t);
+ return toks.every(function(tok){return tokenHit(tok,hay)});
+}
+function toolSuggest(q){
+ var toks=String(q||'').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+ return T.map(function(t){
+  var hay=toolHay(t),score=0;
+  toks.forEach(function(tok){if(tokenHit(tok,hay))score+=2;if(t[1].toLowerCase().indexOf(tok)===0)score+=2});
+  return{t:t,score:score};
+ }).filter(function(x){return x.score>0}).sort(function(a,b){return b.score-a.score}).slice(0,4).map(function(x){return x.t});
+}
+window.__dxSearch={match:toolMatch,suggest:toolSuggest};
+function card(t){return '<a class="tc" href="/'+t[0]+'/"><span class="ic">'+t[4]+'</span><b>'+esc(t[1])+'</b><small>'+esc(t[2])+'</small></a>'}
 function drawHome(q){
- q=(q||'').toLowerCase();var h='',any=false;
+ q=(q||'').trim().toLowerCase();var h='',any=false;
  Object.keys(CATS).forEach(function(c){
-  var l=T.filter(function(t){return t[3]===c&&(!q||(t[1]+' '+t[2]).toLowerCase().indexOf(q)>=0)});
+  var l=T.filter(function(t){return t[3]===c&&toolMatch(t,q)});
   if(l.length){any=true;h+='<h2>'+CATS[c]+'</h2><div class="grid">'+l.map(card).join('')+'</div>'}
  });
- $('homeTools').innerHTML=any?h:'<p>No tool matches “'+esc(q)+'”. Try “pdf”, “scan” or “resume”.</p>';
+ if(any){$('homeTools').innerHTML=h;return}
+ var sug=toolSuggest(q);
+ $('homeTools').innerHTML='<p>No tool matches “'+esc(q)+'”.</p>'+(sug.length?'<h2>Closest tools</h2><div class="grid">'+sug.map(card).join('')+'</div>':'<p>Try “pdf”, “scan”, “compress” or “resume”.</p>');
 }
 $('hsearch').oninput=function(){drawHome(this.value)};
 
@@ -390,10 +505,11 @@ P['pdf-text']={lib:'pdfjs',acc:PDFACC,opts:'<label class="f"><span>OCR language 
  return[{name:stem(fs[0])+'.txt',bytes:new TextEncoder().encode(out.join('\n\n')).buffer,type:'text/plain;charset=utf-8'}]}};
 var TF=[];
 function drawTool(id){
+ if(typeof CUSTOM!=='undefined'&&CUSTOM[id]){CUSTOM[id]();return}
  var t=T.filter(function(x){return x[0]===id})[0],p=P[id];TF=[];
  $('v-tool').innerHTML='<h1>'+t[4]+' '+esc(t[1])+'</h1><p>'+esc(t[2])+' Free to use — no sign-up required. '+(p.server?'Your file is sent to the Doxlio server, converted in a temporary folder and deleted straight after; it is not stored or logged.':'Files stay on your device.')+'</p><div class="card">'+
  (p.nofile?'':'<div class="drop" id="dz"><p>Drag and drop '+(p.multi?'files':'a file')+' here or</p><label class="btn p">Browse files<input type="file" id="tf" accept="'+p.acc+'"'+(p.multi?' multiple':'')+' hidden></label></div><div id="tfl"></div>')+
- '<div id="topts">'+p.opts+'</div><div class="row"><button class="p" id="trun">'+esc(t[1])+'</button></div><div id="tres"></div></div>';
+ '<div id="topts">'+p.opts+'</div><div class="row"><button class="p" id="trun">'+esc(id==='qr'?'Generate QR code':t[1])+'</button></div><div id="tres"></div></div>';
  if(!p.nofile){
   var add=function(list){[].forEach.call(list,function(f){
    var okT=p.exts?p.exts.test(f.name):p.acc.indexOf('pdf')>=0?(f.type==='application/pdf'||/\.pdf$/i.test(f.name)):/^image\/(jpeg|png|webp)$/.test(f.type);
@@ -414,7 +530,11 @@ function drawTool(id){
   var o={};[].forEach.call($('topts').querySelectorAll('input,select,textarea'),function(el){o[el.id]=el.value});
   btn.disabled=true;say('Processing…');$('tres').innerHTML='';
   try{if(p.lib)await lib(p.lib);var out=await p.run(TF,o);
-   $('tres').innerHTML=out.map(function(r,i){return'<div class="fl"><span>'+esc(r.name)+' · '+kb(r.bytes.byteLength)+'</span><button class="p" data-r="'+i+'">Download</button><button data-v="'+i+'">Open</button></div>'}).join('');
+   var total=out.reduce(function(s,r){return s+r.bytes.byteLength},0);
+   $('tres').innerHTML=(TF.length===1?'<p class="note">Before: '+kb(TF[0].size)+' → After: '+kb(total)+'</p>':'')+out.map(function(r,i){
+    var prev='';
+    if(r.type&&r.type.indexOf('image/')===0){prev='<img class="resultPrev" src="'+URL.createObjectURL(new Blob([r.bytes],{type:r.type}))+'" alt="Preview of '+esc(r.name)+'">'}
+    return prev+'<div class="fl"><span>'+esc(r.name)+' · '+kb(r.bytes.byteLength)+'</span><button class="p" data-r="'+i+'">Download</button><button data-v="'+i+'">Open</button></div>'}).join('');
    $('tres').onclick=function(e){var r=e.target.getAttribute('data-r'),v=e.target.getAttribute('data-v'),k=r!=null?r:v;if(k==null)return;var b=new Blob([out[+k].bytes],{type:out[+k].type||'application/pdf'});if(r!=null)dl(b,out[+k].name);else window.open(URL.createObjectURL(b),'_blank')};
    say('Done. '+out.length+' file'+(out.length>1?'s':'')+' ready. Nothing was uploaded.','ok');
   }catch(e){say(e.message||'Something went wrong.','err')}
@@ -449,7 +569,7 @@ $('ocrDoc').onclick=function(){var t=$('ocrOut').value;if(!t)return;var rtl=$('o
 document.addEventListener('click',function(e){if(e.target&&e.target.id==='bOcr'){var c=window.__scanCanvas&&window.__scanCanvas();if(!c){say('Scan a page first.','err');return}OCR_SRC=c;ocrFile=null;location.hash='#/ocr'}});
 
 /* ---------- Print helper and sheet CSS ---------- */
-var SHEETCSS='.sheet{width:794px;min-height:1123px;background:#fff;color:#1b1f2a;font:13px/1.5 Calibri,Arial,sans-serif;box-sizing:border-box;text-align:left}.sheet *{box-sizing:border-box}.sheet h1{font-size:30px;margin:0;line-height:1.15}.sheet h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin:16px 0 6px;color:var(--ac)}.sheet p{margin:0 0 6px;white-space:pre-wrap}.sheet ul{margin:2px 0 6px 18px;padding:0}.ith{display:flex;justify-content:space-between;gap:8px}.its{color:#555;font-style:italic}.it{margin-bottom:9px}.chip{display:inline-block;border:1px solid var(--ac);color:var(--ac);border-radius:99px;padding:1px 9px;margin:0 4px 4px 0;font-size:12px}.sub{font-size:15px;margin:2px 0 8px;color:#444}.ct{font-size:12px;color:#555}.t-modern{display:grid;grid-template-columns:250px 1fr}.t-modern aside{background:var(--ac);color:#fff;padding:34px 22px}.t-modern aside h3{color:#fff;border-bottom:1px solid #fff6;padding-bottom:3px}.t-modern aside .chip{border-color:#fff;color:#fff}.t-modern aside .ct{color:#fff;word-break:break-word}.t-modern main{padding:34px 30px}.t-modern h1{color:var(--ac)}.ph{width:130px;height:130px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 16px;border:3px solid #fff}.t-classic{padding:44px 52px;font-family:Georgia,"Times New Roman",serif}.t-classic .hd{text-align:center;border-bottom:2px solid #222;padding-bottom:10px;margin-bottom:6px}.t-classic h3{color:#222;border-bottom:1px solid #999;padding-bottom:2px}.t-classic .ph{margin:0 auto 8px;border-color:#222}.t-minimal{padding:44px 52px}.t-minimal h1{font-weight:300;letter-spacing:.02em}.t-minimal h3{color:#222;font-weight:700;border-left:4px solid var(--ac);padding-left:8px}.t-minimal .ph{margin:0 0 10px;border-color:var(--ac)}.lt{padding:56px 64px;line-height:1.65}.lt .sp{height:14px}';
+var SHEETCSS='.sheet{width:794px;min-height:1123px;background:#fff;color:#1b1f2a;font:13px/1.5 Calibri,Arial,sans-serif;box-sizing:border-box;text-align:left}.sheet *{box-sizing:border-box}.sheet h1,.sheet .sheetName{font-size:30px;margin:0;line-height:1.15;font-weight:700}.sheet h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin:16px 0 6px;color:var(--ac)}.sheet p{margin:0 0 6px;white-space:pre-wrap}.sheet ul{margin:2px 0 6px 18px;padding:0}.ith{display:flex;justify-content:space-between;gap:8px}.its{color:#555;font-style:italic}.it{margin-bottom:9px}.chip{display:inline-block;border:1px solid var(--ac);color:var(--ac);border-radius:99px;padding:1px 9px;margin:0 4px 4px 0;font-size:12px}.sub{font-size:15px;margin:2px 0 8px;color:#444}.ct{font-size:12px;color:#555}.t-modern{display:grid;grid-template-columns:250px 1fr}.t-modern aside{background:var(--ac);color:#fff;padding:34px 22px}.t-modern aside h3{color:#fff;border-bottom:1px solid #fff6;padding-bottom:3px}.t-modern aside .chip{border-color:#fff;color:#fff}.t-modern aside .ct{color:#fff;word-break:break-word}.t-modern main{padding:34px 30px}.t-modern h1{color:var(--ac)}.ph{width:130px;height:130px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 16px;border:3px solid #fff}.t-classic{padding:44px 52px;font-family:Georgia,"Times New Roman",serif}.t-classic .hd{text-align:center;border-bottom:2px solid #222;padding-bottom:10px;margin-bottom:6px}.t-classic h3{color:#222;border-bottom:1px solid #999;padding-bottom:2px}.t-classic .ph{margin:0 auto 8px;border-color:#222}.t-minimal{padding:44px 52px}.t-minimal h1{font-weight:300;letter-spacing:.02em}.t-minimal h3{color:#222;font-weight:700;border-left:4px solid var(--ac);padding-left:8px}.t-minimal .ph{margin:0 0 10px;border-color:var(--ac)}.lt{padding:56px 64px;line-height:1.65}.lt .sp{height:14px}';
 var st=document.createElement('style');st.textContent=SHEETCSS+'.scale{transform-origin:top left}';document.head.appendChild(st);
 function printSheet(el){if(!el)return;var f=document.createElement('iframe');f.style.cssText='position:fixed;left:-10000px;top:0;width:794px;height:1123px;border:0';document.body.appendChild(f);
  var d=f.contentWindow.document;d.open();d.write('<!doctype html><html><head><meta charset="utf-8"><style>@page{size:A4;margin:0}body{margin:0}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}'+SHEETCSS+'</style></head><body>'+el.outerHTML+'</body></html>');d.close();
@@ -461,7 +581,7 @@ async function sheetCanvas(el){await lib('h2c');var box=document.createElement('
  try{return await html2canvas(cl,{scale:2.5,backgroundColor:'#ffffff',useCORS:true,logging:false,width:794,windowWidth:794})}finally{box.remove()}}
 async function sheetToPdf(el,name){await lib('jspdf');var c=await sheetCanvas(el),J=window.jspdf.jsPDF,pdf=new J({unit:'mm',format:'a4',orientation:'portrait',compress:true}),pg=pdfPageCount(c.width,c.height);
  for(var i=0;i<pg.n;i++){var s=document.createElement('canvas');s.width=c.width;s.height=pg.per;var x=s.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,s.width,s.height);x.drawImage(c,0,i*pg.per,c.width,Math.min(pg.per,c.height-i*pg.per),0,0,c.width,Math.min(pg.per,c.height-i*pg.per));if(i)pdf.addPage('a4','portrait');pdf.addImage(s.toDataURL('image/jpeg',.93),'JPEG',0,0,210,297,undefined,'FAST')}
- pdf.save(name)}
+ dl(new Blob([pdf.output('arraybuffer')],{type:'application/pdf'}),name)}
 async function sheetToPng(el,name){var c=await sheetCanvas(el);await new Promise(function(r){c.toBlob(function(b){dl(b,name);r()},'image/png')})}
 function exportBtn(btnId,wrapId,kind,name){$(btnId).onclick=async function(){var el=$(wrapId).querySelector('.sheet'),b=this,t=b.textContent;if(!el)return;b.disabled=true;b.textContent='Please wait…';say('Preparing your '+(kind==='pdf'?'PDF':'image')+'…');
   try{if(kind==='pdf'){await sheetToPdf(el,name+'.pdf');say('PDF saved as a full A4 page. It is an image of the page; for selectable text use Print and choose “Save as PDF”.','ok')}else{await sheetToPng(el,name+'.png');say('Image saved.','ok')}}
@@ -506,7 +626,7 @@ function rvSheet(){
  sk=s.skills?sec('Skills',chips(R.skills)):'',
  main=(s.sum?sec('Profile','<p>'+esc(R.sum)+'</p>'):'')+(s.exp?sec('Experience',items('exp')):'')+(s.edu?sec('Education',items('edu')):'')+(s.proj?sec('Projects',items('proj')):'')+(s.cert?sec('Certifications',items('cert')):'')+(s.ref?sec('References',items('ref')):'');
  if(R.tpl==='modern')return'<div class="sheet t-modern" style="--ac:'+R.color+'"><aside>'+ph+sec('Contact',contact)+sk+lang+'</aside><main><h1>'+esc(R.name)+'</h1><div class="sub">'+esc(R.title)+'</div>'+main+'</main></div>';
- var head=ph+'<h1>'+esc(R.name)+'</h1><div class="sub">'+esc(R.title)+'</div><div class="ct">'+[R.email,R.phone,R.loc,R.link].filter(Boolean).map(esc).join(' · ')+'</div>';
+ var head=ph+'<div class="sheetName">'+esc(R.name)+'</div><div class="sub">'+esc(R.title)+'</div><div class="ct">'+[R.email,R.phone,R.loc,R.link].filter(Boolean).map(esc).join(' · ')+'</div>';
  return'<div class="sheet t-'+R.tpl+'" style="--ac:'+R.color+'"><div class="hd">'+head+'</div>'+main+sk+lang+'</div>';
 }
 function rvDraw(){$('rvWrap').innerHTML='<div class="scale">'+rvSheet()+'</div>';fit('rvWrap')}
@@ -545,12 +665,13 @@ function clDraft(){return'Dear '+(C.mname||'Hiring Manager')+',\n\nI am excited 
 C.body=clDraft();
 function clForm(){return'<div class="row">'+tplBtns(C.tpl)+'</div><label class="f"><span>Accent colour</span><input type="color" id="clColor" value="'+C.color+'"></label><h3>Your details</h3>'+fld('Full name','name',C.name)+fld('Email','email',C.email)+fld('Phone','phone',C.phone)+fld('Location','loc',C.loc)+fld('Date','date',C.date)+'<h3>Company</h3>'+fld('Hiring manager','mname',C.mname)+fld('Manager title','mtitle',C.mtitle)+fld('Company','company',C.company)+fld('Company address','caddr',C.caddr)+fld('Job title','job',C.job)+fld('Job description (optional)','jd',C.jd,'area')+'<div class="row"><button id="clDraft">Draft from template</button><button id="clAi">Draft with AI</button></div><p class="note">AI drafting needs the Doxlio server with an API key. Without it you will see a clear message.</p><h3>Letter</h3><label class="f"><span>Editable letter text</span><textarea rows="14" id="clBody">'+esc(C.body)+'</textarea></label>'}
 function clSheet(){var hd=[C.email,C.phone,C.loc].filter(Boolean).map(esc).join(' · '),rc=[C.mname,C.mtitle,C.company,C.caddr].filter(Boolean).map(esc).join('<br>'),b=esc(C.body).replace(/\n/g,'<br>');
- var head=R.tpl&&0;return'<div class="sheet t-'+C.tpl+' lt" style="--ac:'+C.color+(C.tpl==='classic'?';font-family:Georgia,serif':'')+'"><div'+(C.tpl==='modern'?' style="border-left:6px solid '+C.color+';padding-left:14px"':C.tpl==='classic'?' style="text-align:center;border-bottom:2px solid #222;padding-bottom:10px"':'')+'><h1'+(C.tpl==='modern'?' style="color:'+C.color+'"':'')+'>'+esc(C.name)+'</h1><div class="ct">'+hd+'</div></div><div class="sp"></div><div class="sp"></div><div>'+esc(C.date)+'</div><div class="sp"></div><div>'+rc+'</div><div class="sp"></div><div class="sp"></div><div>'+b+'</div></div>'}
+ var head=R.tpl&&0;return'<div class="sheet t-'+C.tpl+' lt" style="--ac:'+C.color+(C.tpl==='classic'?';font-family:Georgia,serif':'')+'"><div'+(C.tpl==='modern'?' style="border-left:6px solid '+C.color+';padding-left:14px"':C.tpl==='classic'?' style="text-align:center;border-bottom:2px solid #222;padding-bottom:10px"':'')+'><h1'+(C.tpl==='modern'?' style="color:'+C.color+'"':'')+'>'+esc(C.name)+'</div><div class="ct">'+hd+'</div></div><div class="sp"></div><div class="sp"></div><div>'+esc(C.date)+'</div><div class="sp"></div><div>'+rc+'</div><div class="sp"></div><div class="sp"></div><div>'+b+'</div></div>'}
 function clDraw(){$('clWrap').innerHTML='<div class="scale">'+clSheet()+'</div>';fit('clWrap')}
 function clAll(){$('clForm').innerHTML=clForm();clDraw()}
 $('clForm').addEventListener('input',function(e){var t=e.target;if(t.id==='clColor')C.color=t.value;else if(t.id==='clBody')C.body=t.value;else if(t.getAttribute('data-k'))C[t.getAttribute('data-k')]=t.value;clDraw()});
 $('clForm').addEventListener('click',function(e){var t=e.target;if(t.getAttribute('data-tpl')){C.tpl=t.getAttribute('data-tpl');clAll()}else if(t.id==='clDraft'){C.body=clDraft();clAll()}});
 $('clPrint').onclick=function(){printSheet($('clWrap').querySelector('.sheet'));say('In the print dialog you can print, or choose “Save as PDF”.')};exportBtn('clPdf','clWrap','pdf','Doxlio-cover-letter');exportBtn('clImg','clWrap','png','Doxlio-cover-letter');
+$('clClear').onclick=function(){C.name=C.email=C.phone=C.loc=C.mname=C.mtitle=C.company=C.caddr=C.job=C.jd=C.body='';C.date=new Date().toISOString().slice(0,10);clAll();say('Sample data cleared.','ok')};
 
 
 /* ---------- AI tools (need server) ---------- */
@@ -584,7 +705,12 @@ $('csP').onclick=function(e){var k=e.target.getAttribute('data-c');if(!k)return;
  if(f){$('txIn').value=f(t);statsDraw()}else if(k==='copy'){if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){say('Copied.','ok')})}else if(k==='clear'){$('txIn').value='';statsDraw()}};
 
 /* ---------- Guides ---------- */
-var ART=[['how-to-edit-text-in-an-image','How to edit text in an image online (free)','Change a name, date or spelling in a photo or screenshot and keep the font, size and colour close to the original.','img-text-edit'],
+var ART=[['how-to-compress-a-pdf','How to compress a PDF for email and uploads','Make a PDF smaller for email, job applications and upload limits, and know what quality you lose.','pdf-compress'],
+['how-to-crop-a-pdf','How to crop a PDF and remove margins','Trim white margins and unwanted edges from every page of a PDF.','pdf-crop'],
+['how-to-sign-a-pdf','How to sign a PDF online for free','Draw or type your signature and place it on a PDF page, without printing.','pdf-sign'],
+['how-to-rotate-pdf-pages','How to rotate PDF pages (one or all)','Fix sideways scanned pages with arrow controls and page previews.','pdf-rotate'],
+['how-to-add-a-watermark-to-a-pdf','How to add a watermark to a PDF','Add CONFIDENTIAL, DRAFT or your own text, and move it exactly where you want.','pdf-watermark'],
+['how-to-edit-text-in-an-image','How to edit text in an image online (free)','Change a name, date or spelling in a photo or screenshot and keep the font, size and colour close to the original.','img-text-edit'],
 ['how-to-scan-a-document-with-your-phone','How to scan a document with your phone','Get a clean, straight scan with your phone camera and save it as a PDF.','scanner'],
 ['how-to-merge-pdf-files','How to merge PDF files for free','Combine several PDFs into one file in a few steps, without installing software.','pdf-merge'],
 ['how-to-convert-images-to-pdf','How to convert JPG and PNG images to PDF','Turn photos and screenshots into a single, tidy PDF.','img-pdf'],
@@ -594,10 +720,45 @@ var ART=[['how-to-edit-text-in-an-image','How to edit text in an image online (f
 ['how-to-split-and-extract-pdf-pages','How to split a PDF and extract pages','Pull out just the pages you need or divide a large PDF.','pdf-split'],
 ['how-to-compress-images','How to compress images without ruining them','Make image files smaller for email, forms and websites.','img-compress']];
 var ARTB={
+'how-to-compress-a-pdf':{d:'2026-12-26',i:'Email services and application forms often reject PDFs over a few megabytes. Compressing rebuilds each page as an image at a lower resolution, which can shrink scanned documents a lot. This guide explains how to do it with Doxlio, which level to choose, and the one important trade-off to know first.',s:[
+['The trade-off: text becomes a picture','Compression here works by rendering every page and saving it as a JPEG inside a new PDF. Scanned pages and photos get much smaller. But real, selectable text becomes part of the picture: you can no longer copy text, search the document or click links. Always keep your original file, and do not compress a document whose text people need to copy.'],
+['Step by step','<ol><li>Open <a href="/pdf-compress/">Compress PDF</a> and choose your file (up to 60 pages).</li><li>Pick a level. <b>Balanced</b> suits most documents. <b>Smallest size</b> is for strict upload limits. <b>High quality</b> keeps pages sharper when size is less critical.</li><li>Press <b>Compress PDF</b> and wait while each page is processed on your device.</li><li>Compare the before and after sizes. If the new file is bigger, Doxlio warns you — keep the original in that case.</li><li>Download, then open the result and zoom in to check that small text is still readable.</li></ol>'],
+['Which level should you choose?','<ul><li><b>Scanned contracts and forms:</b> Balanced usually keeps text clear.</li><li><b>Photos and colour pages:</b> High quality, unless the limit is tight.</li><li><b>Very large scans:</b> Smallest size, then check readability carefully.</li></ul><p>If the result is still too large, split the PDF into parts with <a href="/pdf-split/">Split PDF</a>, or remove pages you do not need with <a href="/pdf-delete/">Delete PDF pages</a>.</p>'],
+['When compression will not help','A PDF that already contains compressed images, or a short text document, may not shrink at all. Text-only PDFs are often smaller before compression, because real text takes almost no space. In that case the honest answer is to send the original.'],
+['Is it private?','The pages are rendered and rebuilt in your browser. Your PDF is not uploaded to a Doxlio server; only the PDF libraries are downloaded from public networks when needed.']
+],faq:[['Will the text stay selectable?','No. Pages become images, so text cannot be copied or searched. Keep the original.'],['Why is my compressed file bigger?','Your PDF was already efficient. Try Smallest size, or keep the original file.'],['Is there a page limit?','Yes, 60 pages at a time. Split longer PDFs first.'],['Does Doxlio add a watermark?','No.']]},
+'how-to-crop-a-pdf':{d:'2026-12-26',i:'Scanned pages often have wide white margins, dark edges or a border you do not want. Cropping trims a percentage from the top, bottom, left and right of every page, so the document looks tidy and prints larger. Here is how to do it without installing software.',s:[
+['What cropping does','Cropping changes the visible page area. With Doxlio you choose how much to trim from each side as a percentage of the page size, and the same trim is applied to every page. It is ideal when all pages were scanned the same way. It is not the right tool if each page needs a different crop.'],
+['Step by step','<ol><li>Open <a href="/pdf-crop/">Crop PDF</a> and choose your file. A preview of the first page appears.</li><li>Move the four sliders: top, bottom, left and right. The shaded area in the preview is what will be removed.</li><li>Leave a small safety margin around text, signatures and page numbers.</li><li>Name the document if you like, then press <b>Crop PDF</b>.</li><li>Download and check a few pages, including the last one.</li></ol>'],
+['Tips for a clean result','<ul><li>Crop a little less than you think. Cutting into a letter or a stamp looks worse than a small margin.</li><li>For scanned books, check both odd and even pages: margins can alternate.</li><li>Sideways pages should be fixed first with <a href="/pdf-rotate/">Rotate PDF</a>, so top and bottom mean what you expect.</li><li>To remove a whole page instead, use <a href="/pdf-delete/">Delete PDF pages</a>.</li></ul>'],
+['Can cropped content come back?','Treat the cropped file as final and keep your original. Some PDF editors can reveal areas outside the crop box, so never rely on cropping to hide private information. To hide content properly, cover it before sharing and check the result, or do not share that page at all.'],
+['Is it private?','Cropping runs in your browser. Your file is not uploaded to a Doxlio server.']
+],faq:[['Does cropping reduce quality?','No. The page content is unchanged; only the visible area is trimmed.'],['Can I crop only one page?','The same crop applies to all pages. Split the PDF first if one page needs different treatment.'],['Does it work on a phone?','Yes, in a current mobile browser.']]},
+'how-to-sign-a-pdf':{d:'2026-12-26',i:'Printing, signing and scanning a document just to add your name is slow. With Doxlio you can draw your signature with a finger or mouse, or type your name in a handwriting style, then place it exactly where it belongs on the page — free, and without uploading the document.',s:[
+['Visual signature vs digital signature','This tool places a <b>picture</b> of your signature on the page. That is what most everyday forms, agreements between people and school or office paperwork need. It is <b>not</b> a certified digital signature: it does not prove identity, does not detect later changes, and may not satisfy courts, banks or government systems that require a qualified e-signature. If an organisation asks for a certified signature, use their approved method.'],
+['Step by step','<ol><li>Open <a href="/pdf-sign/">Sign PDF</a> and choose your document.</li><li>Draw your signature in the box, or type your name and press <b>Use typed name</b>.</li><li>Use the sliders to move the signature left/right and up/down, and set its width. The preview shows the page you selected.</li><li>Choose where it goes: last page, first page, every page, or one page number.</li><li>Press <b>Sign PDF</b>, download, and open the result to confirm the signature sits on the line.</li></ol>'],
+['Making it look right','<ul><li>Sign at a natural size. A signature wider than about a third of the page looks pasted on.</li><li>Place it just above the signature line, not over printed text.</li><li>On a phone, draw slowly with a fingertip; clear and retry if it looks shaky.</li><li>Add the date with the same tool by typing it, or write it in the form fields first.</li></ul>'],
+['Safety','Only sign documents you have read and agree with, and only with your own signature. Never sign for someone else unless you are legally allowed to. Keep the unsigned original and the signed copy.'],
+['Is it private?','Your document and signature are processed in your browser and are not uploaded to a Doxlio server. Close the page when you finish on a shared device.']
+],faq:[['Is this legally binding?','A visual signature is accepted for many everyday agreements, but rules vary by country and document type. For high-value or official matters, get proper advice.'],['Can I sign every page?','Yes, choose “Every page”.'],['Can I use a photo of my signature?','Draw or type it in the tool. A clean drawn signature usually looks better than a photo with a grey background.']]},
+'how-to-rotate-pdf-pages':{d:'2026-12-26',i:'Scanners and phones often produce sideways or upside-down pages. Rotating fixes the viewing angle without re-scanning. With Doxlio you see a thumbnail of every page, turn pages with arrow buttons, and save a corrected PDF — free and without uploading your file.',s:[
+['Step by step','<ol><li>Open <a href="/pdf-rotate/">Rotate PDF</a> and choose your file. Page thumbnails appear.</li><li>Tick the pages you want to turn, or type a range such as 1-3, 5 and press <b>Select range</b>.</li><li>Use <b>↺ Rotate all left</b> or <b>Rotate all right ↻</b> for the selected pages, or the small arrows under a single page.</li><li>Check the angle shown under each page and the preview direction.</li><li>Name the document, press <b>Process PDF</b> and download the result.</li></ol>'],
+['Which way should you turn?','If the top of the text points to the right, rotate left (↺). If the top points to the left, rotate right (↻). Upside-down pages need two turns in either direction. The preview updates immediately, so you can see the result before saving.'],
+['Mixed documents','Many scanned files mix portrait and landscape pages. Select only the sideways pages by ticking them or using a range, so correct pages stay untouched. To change page order afterwards, use <a href="/pdf-reorder/">Reorder PDF pages</a>.'],
+['Quality and originals','Rotation changes only the page angle setting; the content is not re-rendered, so quality does not drop. Your original file is never changed — you download a new PDF.'],
+['Is it private?','Rotation runs in your browser. Your PDF is not uploaded to a Doxlio server.']
+],faq:[['Can I rotate just one page?','Yes. Tick only that page, or select its number as a range.'],['Will text stay selectable?','Yes. Only the page angle changes.'],['Why do I only see 80 previews?','For very long PDFs, previews show the first 80 pages, but rotate-all and ranges still apply to every page.']]},
+'how-to-add-a-watermark-to-a-pdf':{d:'2026-12-26',i:'A watermark such as CONFIDENTIAL, DRAFT or COPY marks how a document should be treated. With Doxlio you can write the text in English, Urdu, Arabic or another script, then move it up, down, left or right, change its size, angle and opacity, and preview it on the page before saving.',s:[
+['Step by step','<ol><li>Open <a href="/pdf-watermark/">Add watermark</a> and choose your PDF.</li><li>Type the watermark text. Urdu and Arabic text works because the text is drawn as an image.</li><li>Move it with the <b>left/right</b> and <b>up/down</b> sliders. 50% and 50% is the centre of the page.</li><li>Set the text size, rotation and opacity. A diagonal angle around 45° with low opacity is the classic look.</li><li>Check the first-page preview, name the document and press <b>Add watermark</b>.</li><li>Download and open the result to check a few pages.</li></ol>'],
+['Choosing settings that stay readable','<ul><li><b>Opacity:</b> 15–30% marks the page without fighting the text.</li><li><b>Size:</b> large enough to notice at a glance, small enough not to cover whole paragraphs.</li><li><b>Position:</b> centre for drafts; a corner at low opacity for copies and samples.</li><li><b>Colour:</b> grey is neutral. Red reads as a warning; use it only when that is the message.</li></ul>'],
+['What a watermark cannot do','A visible watermark is a label, not protection. It does not stop copying, and a determined person can cover or remove it. Never rely on a watermark to keep information secret. Share sensitive documents only with people who should see them.'],
+['Every page or one page?','The watermark is placed at the same relative position on every page, which suits drafts and confidential files. If only one page needs marking, split that page out with <a href="/pdf-split/">Split PDF</a>, watermark it, then merge it back with <a href="/pdf-merge/">Merge PDF</a>.'],
+['Is it private?','The watermark is drawn in your browser. Your PDF is not uploaded to a Doxlio server.']
+],faq:[['Can I use Urdu or Arabic text?','Yes. The text is rendered as an image, so Urdu, Arabic and other scripts work.'],['Can I move the watermark to a corner?','Yes. Set position X near 0 or 100 and position Y near 0 or 100.'],['Does it work on scanned PDFs?','Yes. The watermark is drawn on top of each page image.']]},
 'how-to-edit-text-in-an-image':{d:'2026-11-15',i:'Sometimes you need to fix a typo in a screenshot, change the date on your own poster or update a name in a design you made. With the free Edit Text in Image tool you can do this in your browser, without extra software, and without uploading the picture to a server.',s:[
 ['What you can and cannot do','You can change text in a JPG, PNG or WebP image (up to 25 MB): replace a word or a whole line, delete text, and adjust font, size, colour and position. The tool does not rebuild the original file; it paints over the old text and writes the new text in a similar style. It works best on text over plain or smooth backgrounds.'],
 ['Use it responsibly','Only edit images you own or have permission to change. Do not alter identity documents, certificates, tickets, invoices, receipts or messages to mislead or defraud anyone. Editing documents that way can be illegal and can hurt real people. Good uses are fixing a typo in your own design, updating an old poster, translating your own graphic or hiding private details before you share a screenshot.'],
-['Step 1: Upload and let Doxlio find the text','Open <a href="#/img-text-edit">Edit Text in Image</a>, choose the language of the text and upload your image. Doxlio analyses the picture automatically and draws boxes around the text it finds. If your text is Urdu, Arabic or Hindi, choose that language first.'],
+['Step 1: Upload and let Doxlio find the text','Open <a href="/img-text-edit/">Edit Text in Image</a>, choose the language of the text and upload your image. Doxlio analyses the picture automatically and draws boxes around the text it finds. If your text is Urdu, Arabic or Hindi, choose that language first.'],
 ['Step 2: Tap the text and type','Tap a line of text on the image. A box appears right over it with the old text inside. Type the new text, then press the check mark to apply it. Use the bin to delete the text, the gear for style options and the cross to cancel. Use “Edit single words” to change just one word, or “Draw an area manually” if some text was missed. The zoom control helps on a small screen.'],
 ['Step 3: Match font, size and colour','Doxlio compares the shape of your original text with many fonts, including fonts on your device and a library of web fonts, and picks the closest one. It also estimates the size and colour. Open the gear panel to see the <b>Closest fonts</b>: tap one to try it, and the text changes instantly. Press “Find a closer font” to load more fonts. If you have the original font file (.ttf, .otf or .woff), use “Use my own font file” for an exact match.'],
 ['Step 4: Check the background and save','Zoom in and look at the repaired area. On a flat colour it is usually invisible. If a trace of the old text remains, increase the erase margin; if the colour is slightly off, choose “Pick a colour” for the background. Use Undo if you do not like a change, or Reset to start over. When you are happy, press Save PNG (best quality) or Save JPG (smaller file).'],
@@ -607,30 +768,30 @@ var ARTB={
 'how-to-scan-a-document-with-your-phone':{d:'2026-11-15',i:'A phone camera can replace a flatbed scanner if you take the photo carefully and clean it up afterwards. This guide shows how to get a readable, straight PDF of a form, receipt, contract or school notes using the free Doxlio scanner in your browser, and how to avoid the usual problems: shadows, blur, skewed pages and huge files.',s:[
 ['What you need','<ul><li>A phone (or any device with a camera) and a modern browser such as Chrome, Edge or Safari.</li><li>The page you want to scan and a flat, dark surface.</li><li>Good light. Daylight near a window is better than a lamp directly above the page.</li></ul><p>You do not need an account. The scanner runs in your browser and Doxlio does not add a watermark.</p>'],
 ['Step 1: Prepare the page','Flatten the page as much as you can. Remove paper clips and smooth folds. Put it on a plain, darker surface so the edges stand out: a white sheet on a dark table is easy for the edge detector, a white sheet on a white table is not. Keep your hand and phone from casting a shadow over the text.'],
-['Step 2: Take the photo or import one','Open the <a href="#/scanner">Doxlio scanner</a> and choose <b>Open camera</b>. Your browser asks for permission to use the camera: allow it. The rear camera is used by default, and you can switch cameras. Hold the phone parallel to the page, fill most of the frame and tap the shutter. If you already have a photo, choose <b>Upload image</b> instead (JPG, PNG or WebP up to 25 MB).'],
+['Step 2: Take the photo or import one','Open the <a href="/scanner/">Doxlio scanner</a> and choose <b>Open camera</b>. Your browser asks for permission to use the camera: allow it. The rear camera is used by default, and you can switch cameras. Hold the phone parallel to the page, fill most of the frame and tap the shutter. If you already have a photo, choose <b>Upload image</b> instead (JPG, PNG or WebP up to 25 MB).'],
 ['Step 3: Check the four corners','Doxlio tries to find the page edges automatically. Look at the frame: if a corner is off, drag it. The crop screen has eight handles, four on the corners and four in the middle of the edges, so you can move a whole edge at once. Press <b>Auto detect</b> to try again or <b>Reset crop</b> to start over. When the frame follows the page, press <b>Scan</b>: the page is straightened so it looks rectangular even if you photographed it at an angle.'],
 ['Step 4: Choose a filter','<ul><li><b>Auto enhance</b> or <b>Document</b>: best for printed text and forms. They even out the lighting and make the paper look white.</li><li><b>Black &amp; White</b>: smallest PDFs and sharpest text, but pale pencil or photos can disappear.</li><li><b>Color boost</b> or <b>Original</b>: for stamps, signatures in colour or pictures.</li></ul><p>Then fine-tune brightness, contrast and sharpness. Use the before/after button to compare.</p>'],
 ['Step 5: Add pages and save','Add more pages with the camera or the gallery. You can reorder pages, rotate or delete single pages and re-crop any page. When you are done, choose <b>Download PDF</b> for one A4 PDF with all pages, or save a page as JPG. Name the file clearly, for example “rent-agreement-2026.pdf”.'],
-['Common problems and fixes','<ul><li><b>The text is blurry.</b> Hold the phone steady, tap to focus, and use more light. Do not zoom digitally; move closer instead.</li><li><b>Edges are not detected.</b> Place the page on a contrasting surface or drag the handles yourself.</li><li><b>The page has a shadow.</b> Turn so the light comes from the side opposite your phone, or use the Document filter.</li><li><b>The PDF is too big.</b> Use Black &amp; White for text-only pages, or compress the images with the <a href="#/img-compress">image compressor</a> before making the PDF.</li><li><b>The camera does not open.</b> Check the browser permission for the site, close other apps using the camera, or upload photos instead.</li></ul>'],
+['Common problems and fixes','<ul><li><b>The text is blurry.</b> Hold the phone steady, tap to focus, and use more light. Do not zoom digitally; move closer instead.</li><li><b>Edges are not detected.</b> Place the page on a contrasting surface or drag the handles yourself.</li><li><b>The page has a shadow.</b> Turn so the light comes from the side opposite your phone, or use the Document filter.</li><li><b>The PDF is too big.</b> Use Black &amp; White for text-only pages, or compress the images with the <a href="/img-compress/">image compressor</a> before making the PDF.</li><li><b>The camera does not open.</b> Check the browser permission for the site, close other apps using the camera, or upload photos instead.</li></ul>'],
 ['Is scanning with Doxlio private?','The cropping, filters and PDF creation happen in your browser, and your pictures are not uploaded to a Doxlio server. Some code libraries are downloaded from public networks when you use a tool, so you need an internet connection. For very sensitive documents, remember that your own device and browser are still involved: close the page when you finish and delete files you no longer need.']
-],faq:[['Is the scanner free and without a watermark?','Yes. It is free, needs no sign-up and adds no watermark.'],['Can I turn the scan into editable text?','Yes. Use the Extract text (OCR) button after scanning, or the <a href="#/ocr">OCR tool</a>.'],['Which browsers does it work in?','It is built for current Chrome and Edge. Other modern browsers may work, but we mainly use Android Chrome and Windows Chrome.'],['How many pages can I add?','There is no fixed limit, but very many high-resolution pages make the PDF large and slow on a phone.']]},
+],faq:[['Is the scanner free and without a watermark?','Yes. It is free, needs no sign-up and adds no watermark.'],['Can I turn the scan into editable text?','Yes. Use the Extract text (OCR) button after scanning, or the <a href="/ocr/">OCR tool</a>.'],['Which browsers does it work in?','It is built for current Chrome and Edge. Other modern browsers may work, but we mainly use Android Chrome and Windows Chrome.'],['How many pages can I add?','There is no fixed limit, but very many high-resolution pages make the PDF large and slow on a phone.']]},
 
 'how-to-merge-pdf-files':{d:'2026-11-15',i:'Merging PDFs is useful when a form, an application or a report must be sent as one file. With Doxlio you can combine PDFs in your browser for free, without installing anything. The files are not uploaded to a Doxlio server.',s:[
 ['Before you start','Collect your PDFs and give them names that show the order, such as 01-cover.pdf and 02-report.pdf. Remember that password-protected PDFs cannot be opened by the tool: remove the protection first if you are allowed to. Each file can be up to 100 MB.'],
-['Step by step','<ol><li>Open <a href="#/pdf-merge">Merge PDF</a>.</li><li>Add two or more PDFs by dragging them in or choosing Browse files.</li><li>Use the ↑ and ↓ buttons to arrange the order. The merged file follows this list from top to bottom.</li><li>Press <b>Merge PDF</b>.</li><li>Download the merged file and scroll through it to check that every page is present and in the right order.</li></ol>'],
-['If a page is wrong','<ul><li>A page is sideways: use <a href="#/pdf-rotate">Rotate PDF</a>.</li><li>A page is missing or unwanted: use <a href="#/pdf-extract">Extract pages</a> or <a href="#/pdf-delete">Delete pages</a> and merge again.</li><li>The order is wrong: use <a href="#/pdf-reorder">Reorder pages</a> or change the order in the merge list.</li><li>You only need part of a big file: use <a href="#/pdf-split">Split PDF</a> first.</li></ul>'],
-['Will merging reduce the quality?','No. Pages are copied into the new file as they are, so text stays sharp. The size of the result is roughly the sum of the files. If it is too large to email, you can reduce scanned pages by making them with the Black &amp; White filter in the <a href="#/scanner">scanner</a>.'],
-['Merging scans and photos','If your pages are photos or scans, you can first turn images into a PDF with <a href="#/img-pdf">JPG / PNG to PDF</a>, then merge that PDF with your other documents.'],
+['Step by step','<ol><li>Open <a href="/pdf-merge/">Merge PDF</a>.</li><li>Add two or more PDFs by dragging them in or choosing Browse files.</li><li>Use the ↑ and ↓ buttons to arrange the order. The merged file follows this list from top to bottom.</li><li>Press <b>Merge PDF</b>.</li><li>Download the merged file and scroll through it to check that every page is present and in the right order.</li></ol>'],
+['If a page is wrong','<ul><li>A page is sideways: use <a href="/pdf-rotate/">Rotate PDF</a>.</li><li>A page is missing or unwanted: use <a href="/pdf-extract/">Extract pages</a> or <a href="/pdf-delete/">Delete pages</a> and merge again.</li><li>The order is wrong: use <a href="/pdf-reorder/">Reorder pages</a> or change the order in the merge list.</li><li>You only need part of a big file: use <a href="/pdf-split/">Split PDF</a> first.</li></ul>'],
+['Will merging reduce the quality?','No. Pages are copied into the new file as they are, so text stays sharp. The size of the result is roughly the sum of the files. If it is too large to email, you can reduce scanned pages by making them with the Black &amp; White filter in the <a href="/scanner/">scanner</a>.'],
+['Merging scans and photos','If your pages are photos or scans, you can first turn images into a PDF with <a href="/img-pdf/">JPG / PNG to PDF</a>, then merge that PDF with your other documents.'],
 ['Is it private?','The merge happens on your device. The PDF library is downloaded from a public network the first time, so you need an internet connection, but your PDF files are not sent to Doxlio.']
 ],faq:[['Is there a limit on the number of PDFs?','No fixed limit. Very many large files can be slow because everything runs on your device.'],['Can I merge a protected PDF?','No. Protected or encrypted PDFs cannot be opened by this tool.'],['Does it work on a phone?','Yes, in a current mobile browser. Large files may be slow.'],['Does Doxlio add a watermark?','No.']]},
 
 'how-to-convert-images-to-pdf':{i:'Many forms accept only PDF, while your documents may be photos or screenshots. Combining images into one PDF is quick.',s:[['Pick the right images','JPG, PNG and WebP images work. Use clear pictures; if they are photos of paper, scan them with perspective correction first.'],['Order the pages','Put the images in reading order. Each image becomes one page.'],['Choose a page size','A4 fits images onto standard pages with margins. Matching the image size keeps every pixel, which suits screenshots and drawings.'],['Download and review','Open the PDF and check orientation, order and readability before sending it.']]},
 'how-to-extract-text-from-an-image':{d:'2026-11-15',i:'You can copy text out of a photo, a screenshot or a scanned page with OCR (optical character recognition). This guide explains how OCR works, what makes it succeed or fail, and how to use the free Doxlio OCR tool for English, Urdu, Arabic, Hindi, French, Spanish and German.',s:[
 ['What OCR does','OCR looks at the shapes in an image and guesses which letters they are, then gives you the result as text you can copy, search and edit. It reads <b>printed</b> text well. It struggles with handwriting, very small text, decorative fonts and pictures of text on curved or crumpled surfaces.'],
-['Step by step with Doxlio','<ol><li>Open the <a href="#/ocr">OCR tool</a>.</li><li>Choose the <b>language</b> of the text first. This matters: the engine uses a different model for each language.</li><li>Upload a JPG, PNG or WebP image (up to 25 MB), or scan a page with the <a href="#/scanner">Doxlio scanner</a> and press <b>Extract text (OCR)</b>.</li><li>Press <b>Extract text</b>. The first time you use a language, its data downloads, so wait a little and keep your internet on.</li><li>Read the result and correct mistakes in the text box.</li><li>Copy the text, download a TXT file, or export a Word-compatible .doc file.</li></ol>'],
+['Step by step with Doxlio','<ol><li>Open the <a href="/ocr/">OCR tool</a>.</li><li>Choose the <b>language</b> of the text first. This matters: the engine uses a different model for each language.</li><li>Upload a JPG, PNG or WebP image (up to 25 MB), or scan a page with the <a href="/scanner/">Doxlio scanner</a> and press <b>Extract text (OCR)</b>.</li><li>Press <b>Extract text</b>. The first time you use a language, its data downloads, so wait a little and keep your internet on.</li><li>Read the result and correct mistakes in the text box.</li><li>Copy the text, download a TXT file, or export a Word-compatible .doc file.</li></ol>'],
 ['Tips for Urdu, Arabic and Hindi','<ul><li>Choose Urdu, Arabic or Hindi before you press Extract. Urdu and Arabic are shown right-to-left.</li><li>Use a sharp, high-contrast image of <b>printed</b> text. Nastaliq-style Urdu with decorative ligatures is much harder than plain Naskh-style print.</li><li>Check dots, diacritics and numbers carefully. They are the most common errors.</li><li>If a page mixes languages (for example English names inside Urdu text), run OCR twice with different languages and combine the results.</li></ul>'],
 ['How to improve accuracy','<ul><li>Photograph the page straight on, with even light and no shadow.</li><li>Crop away the background so only the text remains.</li><li>Use a higher resolution if the letters are small. Text should be at least about 20 pixels tall.</li><li>Straighten rotated or skewed pages first with the scanner.</li><li>Prefer black text on white. Light text on a coloured background can fail; try the Black &amp; White filter in the scanner first.</li></ul>'],
-['PDFs and screenshots','Screenshots work like any other image. For PDFs, use <a href="#/pdf-text">PDF to Text</a>: if the PDF already contains real text it is copied directly, and only scanned pages go through OCR.'],
+['PDFs and screenshots','Screenshots work like any other image. For PDFs, use <a href="/pdf-text/">PDF to Text</a>: if the PDF already contains real text it is copied directly, and only scanned pages go through OCR.'],
 ['What happens to your image?','The recognition runs in your browser. Your image is not uploaded to a Doxlio server. The OCR engine and the language data are downloaded from public networks when needed, so an internet connection is required the first time.']
 ],faq:[['Does Doxlio OCR work for Urdu?','Yes. Choose Urdu before extracting. Plain printed text works best.'],['Can it read handwriting?','Not reliably. Expect many mistakes with handwriting.'],['Is there a limit on image size?','Images up to 25 MB are accepted. Very large images are slower.'],['Can I get a Word file?','Yes. Export a Word-compatible .doc file, or copy the text into any editor.']]},
 
@@ -645,20 +806,20 @@ function faqLd(f){return{'@type':'FAQPage',mainEntity:f.map(function(q){return{'
 function crumbLd(items){return{'@type':'BreadcrumbList',itemListElement:items.map(function(x,i){return{'@type':'ListItem',position:i+1,name:x[0],item:x[1]}})}}
 function origin(){return(location.origin&&location.origin!=='null'?location.origin:'https://doxlio.com')+'/'}
 function blogHtml(r){
- function cards(ex){return'<div class="grid">'+ART.filter(function(x){return x[0]!==ex}).map(function(x){return'<a class="tc" href="#/blog-'+x[0]+'"><b>'+esc(x[1])+'</b><small>'+esc(x[2])+'</small></a>'}).join('')+'</div>'}
+ function cards(ex){return'<div class="grid">'+ART.filter(function(x){return x[0]!==ex}).map(function(x){return'<a class="tc" href="/blog/'+x[0]+'/"><b>'+esc(x[1])+'</b><small>'+esc(x[2])+'</small></a>'}).join('')+'</div>'}
  if(r==='blog')return'<h1>Guides</h1><p>Practical how-to articles for scanning, PDFs, images and job documents. Free to use — no sign-up required.</p>'+cards('');
  var s=r.slice(5),m=ART.filter(function(x){return x[0]===s})[0],b=ARTB[s],tl=T.filter(function(t){return t[0]===m[3]})[0],cf=window.DX_CONFIG||{},by=cf.authorName?'By '+esc(cf.authorName):'By the Doxlio team';
- return'<article class="card"><h1>'+esc(m[1])+'</h1>'+(b.d?'<p class="note">'+by+' · Last updated '+fmtD(b.d)+'</p>':'')+'<p>'+b.i+'</p>'+b.s.map(function(x){return'<h2>'+x[0]+'</h2>'+(/^\s*</.test(x[1])?x[1]:'<p>'+x[1]+'</p>')}).join('')+(b.faq?faqHtml(b.faq):'')+(tl?'<p><a class="btn p" href="#/'+tl[0]+'">Try the free '+esc(tl[1])+' tool</a></p>':'')+'</article><h2>More guides</h2>'+cards(s)}
+ return'<article class="card"><h1>'+esc(m[1])+'</h1>'+(b.d?'<p class="note">'+by+' · Last updated '+fmtD(b.d)+'</p>':'')+'<p>'+b.i+'</p>'+b.s.map(function(x){return'<h2>'+x[0]+'</h2>'+(/^\s*</.test(x[1])?x[1]:'<p>'+x[1]+'</p>')}).join('')+(b.faq?faqHtml(b.faq):'')+(tl?'<p><a class="btn p" href="/'+tl[0]+'/">Try the free '+esc(tl[1])+' tool</a></p>':'')+'</article><h2>More guides</h2>'+cards(s)}
 function articleLd(s){var m=ART.filter(function(x){return x[0]===s})[0],b=ARTB[s],cf=window.DX_CONFIG||{},u=origin()+'blog/'+s+'/',L=[{'@type':'Article',headline:m[1],description:m[2],datePublished:b.d||'2026-11-01',dateModified:b.d||'2026-11-01',mainEntityOfPage:u,author:cf.authorName?{'@type':'Person',name:cf.authorName}:{'@type':'Organization',name:'Doxlio',url:origin()},publisher:{'@type':'Organization',name:'Doxlio',logo:{'@type':'ImageObject',url:origin()+'icon.png'}}},crumbLd([['Doxlio',origin()],['Guides',origin()+'blog/'],[m[1],u]])];if(b.faq)L.push(faqLd(b.faq));return L}
 /* About / How to use / FAQ text under every tool (loaded from seo-content.js) */
 function seoRender(r){var box=$('seoBox');if(!box)return;var d=window.DX_SEO&&window.DX_SEO.tools&&window.DX_SEO.tools[r];if(!d||!inT(r)){box.innerHTML='';return}
- var rel=(d.rel||[]).map(function(id){var t=T.filter(function(x){return x[0]===id})[0];if(t)return'<a class="btn" href="#/'+id+'">'+esc(t[1])+'</a>';var m=id.indexOf('blog-')===0&&ART.filter(function(x){return'blog-'+x[0]===id})[0];return m?'<a class="btn" href="#/'+id+'">'+esc(m[1])+'</a>':''}).join(' ');
+ var rel=(d.rel||[]).map(function(id){var t=T.filter(function(x){return x[0]===id})[0];if(t)return'<a class="btn" href="/'+id+'/">'+esc(t[1])+'</a>';var m=id.indexOf('blog-')===0&&ART.filter(function(x){return'blog-'+x[0]===id})[0];return m?'<a class="btn" href="/blog/'+m[0]+'/">'+esc(m[1])+'</a>':''}).join(' ');
  box.innerHTML='<section class="card"><h2>'+esc(d.h)+'</h2><p>'+esc(d.p)+'</p><h3>How to use it</h3><ol>'+d.steps.map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ol>'+faqHtml(d.faq).replace('<h2>','<h3>').replace('</h2>','</h3>')+(rel?'<h3>Related tools and guides</h3><div class="cs">'+rel+'</div>':'')+'</section>';
  var t=T.filter(function(x){return x[0]===r})[0];ldSet([faqLd(d.faq),crumbLd([['Doxlio',origin()],[t[1],origin()+r+'/']])])}
 var seoLoading=false;
 function seoLoad(r){var box=$('seoBox');if(box)box.innerHTML='';if(window.DX_SEO){seoRender(r);return}
- if(seoLoading||!inT(r))return;seoLoading=true;var s=document.createElement('script');s.src='/seo-content.js';s.onload=function(){seoLoading=false;var cur=(location.hash.replace(/^#\/?/,'')||window.DX_ROUTE||'home').split('?')[0];seoRender(cur)};s.onerror=function(){seoLoading=false};document.head.appendChild(s)}
-function drawGuides(){$('homeGuides').innerHTML='<h2>Guides</h2><div class="grid">'+ART.slice(0,4).map(function(x){return'<a class="tc" href="#/blog-'+x[0]+'"><b>'+esc(x[1])+'</b><small>'+esc(x[2])+'</small></a>'}).join('')+'</div><p><a href="#/blog">See all guides →</a></p>'}
+ if(seoLoading||!inT(r))return;seoLoading=true;var s=document.createElement('script');s.src='/seo-content.js';s.onload=function(){seoLoading=false;seoRender(currentRoute())};s.onerror=function(){seoLoading=false};document.head.appendChild(s)}
+function drawGuides(){$('homeGuides').innerHTML='<h2>Guides</h2><div class="grid">'+ART.slice(0,4).map(function(x){return'<a class="tc" href="/blog/'+x[0]+'/"><b>'+esc(x[1])+'</b><small>'+esc(x[2])+'</small></a>'}).join('')+'</div><p><a href="/blog/">See all guides →</a></p>'}
 ART.forEach(function(x){TITLE['blog-'+x[0]]=x[1]+' – Doxlio'});
 
 
@@ -864,53 +1025,439 @@ $('iteFontFile').onchange=async function(){var f=this.files[0];this.value='';if(
  try{var nmf='DXUser'+FONTS.length,ff=new FontFace(nmf,await readBuf(f));await ff.load();document.fonts.add(ff);FONTS.push([f.name.replace(/\.[^.]+$/,''),'"'+nmf+'"']);iteFontOpts();$('iteFont').value=FONTS.length-1;isay('Font added: '+f.name,'ok');itePrev()}catch(e){isay('Could not load this font file.','err')}};
 window.__sheet={pageCount:pdfPageCount};window.__ite={IT:IT,select:iteSelect,render:iteRender,P:iteP,auto:iteAuto,ed:iteEd,apply:iteDoApply,loadFont:iteLoadFont,FONTS:FONTS,opts:iteFontOpts};
 
-/* ---------- Get the app (PWA install / Google Play) ---------- */
-var APPCFG=window.DX_CONFIG||{},deferredInstall=null,UA=navigator.userAgent||'',IS_AND=/Android/i.test(UA),IS_IOS=/iPhone|iPad|iPod/i.test(UA);
-function isApp(){try{return(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true||/[?&]source=pwa/.test(location.search)||(document.referrer||'').indexOf('android-app://')===0}catch(e){return false}}
-function appDismissed(){try{return(+localStorage.getItem('dx_app_dismiss')||0)>Date.now()}catch(e){return false}}
-function appInstallNow(){if(!deferredInstall)return;var d=deferredInstall;deferredInstall=null;d.prompt();if(d.userChoice)d.userChoice.then(function(c){if(c&&c.outcome==='accepted'){var b=$('appBanner');if(b)b.remove()}appPage()})}
-function appBanner(){if(isApp()||appDismissed()||$('appBanner'))return;var play=APPCFG.playStoreUrl,apk=APPCFG.apkUrl,act='';
- if(IS_AND&&play)act='<a class="btn p" href="'+esc(play)+'" rel="noopener">Get on Google Play</a>';
- else if(deferredInstall)act='<button class="p" id="appInstall">Install app</button>';
- else if(IS_AND&&apk)act='<a class="btn p" href="'+esc(apk)+'">Download app</a>';
- else if(IS_IOS)act='<a class="btn p" href="#/app">How to install</a>';
- else return;
- var d=document.createElement('div');d.id='appBanner';d.className='appBanner';d.setAttribute('role','region');d.setAttribute('aria-label','Get the Doxlio app');
- d.innerHTML='<img src="/icon-192.png" width="40" height="40" alt="">'+'<div class="abT"><b>Get the Doxlio app</b>Scan, edit PDFs and more, faster in the app.</div>'+act+'<button class="x" id="appX" aria-label="Dismiss">✕</button>';
- document.body.appendChild(d);
- var ins=$('appInstall');if(ins)ins.onclick=appInstallNow;
- $('appX').onclick=function(){try{localStorage.setItem('dx_app_dismiss',String(Date.now()+14*864e5))}catch(e){}d.remove()}}
-function appPage(){var box=$('appBtns');if(!box)return;var h='',play=APPCFG.playStoreUrl,apk=APPCFG.apkUrl;
- if(isApp())h='<p class="ok">You are already using the Doxlio app.</p>';
- else{if(play)h+='<p><a class="btn p" href="'+esc(play)+'" rel="noopener">Get it on Google Play</a></p>';
-  if(deferredInstall)h+='<p><button class="p" id="appInstall2">Install the Doxlio app</button></p>';
-  if(apk)h+='<p><a class="btn" href="'+esc(apk)+'">Download the Android app (APK)</a></p>';
-  if(IS_IOS)h+='<p><b>iPhone / iPad:</b> open this page in Safari, tap the Share button, then choose <b>Add to Home Screen</b>.</p>';
-  else if(!play&&!deferredInstall&&!apk)h+='<p><b>Android:</b> open <b>doxlio.com</b> in Chrome, tap the ⋮ menu and choose <b>Install app</b> (or <b>Add to Home screen</b>).</p><p><b>Computer:</b> in Chrome or Edge, click the install icon at the right end of the address bar.</p>'}
- box.innerHTML=h;var i2=$('appInstall2');if(i2)i2.onclick=appInstallNow}
-window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredInstall=e;appBanner();appPage()});
-window.addEventListener('appinstalled',function(){var b=$('appBanner');if(b)b.remove();deferredInstall=null;appPage()});
+/* ---------- Custom PDF tools (rotate / crop / watermark / compress / sign) ---------- */
+function normAngle(a){return ((Math.round(a)%360)+360)%360}
+function cropBoxMath(box,top,bottom,left,right){
+ var l=Math.max(0,Math.min(90,left)),r=Math.max(0,Math.min(90,right)),t=Math.max(0,Math.min(90,top)),b=Math.max(0,Math.min(90,bottom));
+ if(l+r>=95||t+b>=95)throw new Error('Crop margins are too large. Left + right and top + bottom must each stay under 95%.');
+ return{x:box.x+box.width*l/100,y:box.y+box.height*b/100,width:box.width*(100-l-r)/100,height:box.height*(100-t-b)/100};
+}
+function wmPlacement(pageW,pageH,imgW,imgH,xPct,yPct,rotVisual){
+ var cx=pageW*xPct/100,cy=pageH*(1-yPct/100),pdfRot=-rotVisual,rad=pdfRot*Math.PI/180;
+ var ox=-imgW/2,oy=-imgH/2;
+ return{x:cx+ox*Math.cos(rad)-oy*Math.sin(rad),y:cy+ox*Math.sin(rad)+oy*Math.cos(rad),rotate:pdfRot,cx:cx,cy:cy};
+}
+function outPdfName(v,fallback){
+ var n=String(v||'').trim().replace(/[\\/:*?"<>|]+/g,'-').replace(/\.pdf$/i,'').trim();
+ return (n||fallback)+'.pdf';
+}
+function resultCard(el,blob,name,before,note){
+ var after=blob.size,url=URL.createObjectURL(blob);
+ var warn=before&&after>before?'<p class="warn">The new file is larger than the original ('+kb(before)+' → '+kb(after)+'). You can keep the original instead, or try stronger settings.</p>':'';
+ el.innerHTML='<div class="exportReady"><h3>✓ Export ready</h3><p><b>'+esc(name)+'</b></p>'+
+  (before?'<p>Before: '+kb(before)+' → After: '+kb(after)+'</p>':'<p>Size: '+kb(after)+'</p>')+warn+(note?'<p class="note">'+note+'</p>':'')+
+  '<div class="row"><button class="p" id="dxDl">⬇ Download</button><button id="dxOpen">Open preview</button></div></div>';
+ el.querySelector('#dxDl').onclick=function(){dl(blob,name)};
+ el.querySelector('#dxOpen').onclick=function(){var w=window.open(url,'_blank');if(!w)say('Preview was blocked by your browser. Use Download instead.','err')};
+ el.scrollIntoView({block:'nearest'});
+}
+function customShell(id,controls,label){
+ var t=T.filter(function(x){return x[0]===id})[0];
+ $('v-tool').innerHTML='<h1>'+t[4]+' '+esc(t[1])+'</h1><p>'+esc(t[2])+' Free to use — no sign-up required. Files stay on your device.</p>'+
+ '<div class="card"><div class="drop" id="dz"><p>Drag and drop a PDF here or</p><label class="btn p">Browse files<input type="file" id="tf" accept="'+PDFACC+'" hidden></label></div>'+
+ '<div id="tfl"></div><div id="topts">'+controls+'</div>'+
+ '<label class="f"><span>Document name</span><input type="text" id="outName"></label>'+
+ '<div class="row"><button class="p" id="trun" disabled>'+esc(label)+'</button></div><div id="tres"></div></div>';
+}
+async function loadPdfBoth(file){
+ await lib('pdfjs');await lib('pdflib');
+ var buf=await readBuf(file);
+ pdfjsLib.GlobalWorkerOptions.workerSrc=WORKER;
+ var doc;
+ try{doc=await pdfjsLib.getDocument({data:new Uint8Array(buf.slice(0))}).promise}
+ catch(e){throw new Error('Could not open '+file.name+'. It may be encrypted or damaged.')}
+ var libDoc;
+ try{libDoc=await PDFLib.PDFDocument.load(buf.slice(0))}
+ catch(e){throw new Error('Could not open '+file.name+'. It may be encrypted or damaged.')}
+ return{buf:buf,doc:doc,libDoc:libDoc,n:doc.numPages};
+}
+function bindPdfFile(state,suffix,onLoad){
+ var add=async function(f){
+  if(!f)return;
+  if(!(f.type==='application/pdf'||/\.pdf$/i.test(f.name))){say(f.name+': choose a PDF file.','err');return}
+  if(f.size>100*1048576){say(f.name+': larger than 100 MB.','err');return}
+  say('Opening PDF…');$('trun').disabled=true;$('tres').innerHTML='';
+  try{
+   state.file=f;state.pdf=await loadPdfBoth(f);
+   $('tfl').innerHTML='<div class="fl"><span>Selected: '+esc(f.name)+' ('+state.pdf.n+' page'+(state.pdf.n>1?'s':'')+' · '+kb(f.size)+')</span></div>';
+   $('outName').value=stem(f)+suffix;
+   await onLoad(state);
+   $('trun').disabled=false;say('PDF ready. Adjust the options, then press the button below.','ok');
+  }catch(e){say(e.message||'Could not open this PDF.','err')}
+ };
+ $('tf').onchange=function(){add(this.files[0]);this.value=''};
+ var dz=$('dz');
+ ['dragover','dragenter'].forEach(function(n){dz.addEventListener(n,function(e){e.preventDefault();dz.classList.add('hot')})});
+ ['dragleave','drop'].forEach(function(n){dz.addEventListener(n,function(e){e.preventDefault();dz.classList.remove('hot')})});
+ dz.addEventListener('drop',function(e){add(e.dataTransfer.files[0])});
+}
+async function pageThumb(doc,i,maxW){
+ var p=await doc.getPage(i+1),vp0=p.getViewport({scale:1}),scale=Math.min(1.2,(maxW||220)/vp0.width);
+ var c=await pdfCanvas(doc,i+1,scale);
+ return{url:c.toDataURL('image/jpeg',.78),w:vp0.width,h:vp0.height};
+}
+async function firstPagePreview(state,imgId){
+ var th=await pageThumb(state.pdf.doc,0,640);
+ var img=$(imgId);if(img){img.src=th.url;img.hidden=false}
+ return th;
+}
+function sliderRow(id,label,min,max,val,unit){
+ return '<label class="f"><span>'+label+': <b id="'+id+'V">'+val+(unit||'')+'</b></span><input type="range" id="'+id+'" min="'+min+'" max="'+max+'" value="'+val+'"></label>';
+}
+function bindSlider(id,unit,cb){
+ var el=$(id);if(!el)return;
+ el.oninput=function(){$(id+'V').textContent=el.value+(unit||'');if(cb)cb(+el.value)};
+}
+
+/* ----- Rotate PDF ----- */
+function drawRotate(){
+ customShell('pdf-rotate',
+  '<div class="row"><button id="rotAllL">↺ Rotate all left</button><button id="rotAllR">Rotate all right ↻</button><button id="rotReset">Reset angles</button></div>'+
+  '<label class="f"><span>Select pages by range, e.g. 1-3, 5</span><input type="text" id="rotRange" placeholder="Leave empty = all pages"></label>'+
+  '<div class="row"><button id="rotSelRange">Select range</button><button id="rotSelAll">Select all</button><button id="rotSelNone">Clear selection</button></div>'+
+  '<p class="note">Tick pages, then use the ↺ ↻ arrows on a page, or rotate all selected pages at once. The angle under each page is its final angle.</p>'+
+  '<div id="rotGrid" class="pageGrid"></div>','Process PDF');
+ var st={file:null,pdf:null,delta:[],sel:[],existing:[]};
+ function paint(){
+  var grid=$('rotGrid');if(!grid)return;
+  [].forEach.call(grid.children,function(card,i){
+   var img=card.querySelector('img'),lab=card.querySelector('.ang'),chk=card.querySelector('input[type=checkbox]');
+   if(img)img.style.transform='rotate('+st.delta[i]+'deg)';
+   if(lab)lab.textContent='Page '+(i+1)+' · '+normAngle(st.existing[i]+st.delta[i])+'°';
+   if(chk)chk.checked=!!st.sel[i];
+   card.classList.toggle('sel',!!st.sel[i]);
+  });
+ }
+ function rotateSelected(step){
+  var any=false;
+  st.sel.forEach(function(s,i){if(s){st.delta[i]=normAngle(st.delta[i]+step);any=true}});
+  if(!any){say('Select at least one page first.','err');return}
+  paint();
+ }
+ $('rotAllL').onclick=function(){rotateSelected(-90)};
+ $('rotAllR').onclick=function(){rotateSelected(90)};
+ $('rotReset').onclick=function(){st.delta=st.delta.map(function(){return 0});paint()};
+ $('rotSelAll').onclick=function(){st.sel=st.sel.map(function(){return true});paint()};
+ $('rotSelNone').onclick=function(){st.sel=st.sel.map(function(){return false});paint()};
+ $('rotSelRange').onclick=function(){
+  try{var idx=$('rotRange').value.trim()?ranges($('rotRange').value,st.pdf.n):st.pdf.libDoc.getPageIndices();
+   st.sel=st.sel.map(function(){return false});idx.forEach(function(i){st.sel[i]=true});paint();say(idx.length+' page(s) selected.','ok');
+  }catch(e){say(e.message,'err')}
+ };
+ bindPdfFile(st,'-rotated',async function(){
+  var n=st.pdf.n;
+  st.delta=new Array(n).fill(0);st.sel=new Array(n).fill(true);
+  st.existing=st.pdf.libDoc.getPages().map(function(p){return normAngle(p.getRotation().angle)});
+  var show=Math.min(n,80),html='';
+  for(var i=0;i<show;i++){
+   var th=await pageThumb(st.pdf.doc,i,200);
+   html+='<div class="pageCard"><div class="pageThumb"><img src="'+th.url+'" alt="Page '+(i+1)+'"></div>'+
+    '<label class="chk"><input type="checkbox" data-sel="'+i+'" checked> Select</label>'+
+    '<div class="ang">Page '+(i+1)+' · '+st.existing[i]+'°</div>'+
+    '<div class="row"><button data-rot="-90" data-i="'+i+'" aria-label="Rotate page '+(i+1)+' left">↺</button>'+
+    '<button data-rot="90" data-i="'+i+'" aria-label="Rotate page '+(i+1)+' right">↻</button></div></div>';
+   if(i%12===11)say('Loading page previews… '+(i+1)+' of '+show);
+  }
+  if(n>show)html+='<p class="note">Showing previews for the first '+show+' of '+n+' pages. Rotate-all and page ranges still apply to every page.</p>';
+  $('rotGrid').innerHTML=html;paint();
+ });
+ $('rotGrid').onclick=function(e){
+  var b=e.target;
+  if(b.getAttribute&&b.getAttribute('data-rot')!=null){
+   var i=+b.getAttribute('data-i');st.delta[i]=normAngle(st.delta[i]+ +b.getAttribute('data-rot'));st.sel[i]=true;paint();
+  }
+ };
+ $('rotGrid').onchange=function(e){
+  var c=e.target;
+  if(c.getAttribute&&c.getAttribute('data-sel')!=null){st.sel[+c.getAttribute('data-sel')]=c.checked;paint()}
+ };
+ $('trun').onclick=async function(){
+  var btn=this;btn.disabled=true;say('Processing…');
+  try{
+   var doc=await PDFLib.PDFDocument.load(st.pdf.buf.slice(0));
+   doc.getPages().forEach(function(p,i){if(st.delta[i])p.setRotation(PDFLib.degrees(normAngle(p.getRotation().angle+st.delta[i])))});
+   var bytes=await doc.save(),name=outPdfName($('outName').value,stem(st.file)+'-rotated');
+   resultCard($('tres'),new Blob([bytes],{type:'application/pdf'}),name,st.file.size,'Angles are saved in the new PDF. Your original file is unchanged.');
+   say('Done. Download your rotated PDF below.','ok');
+  }catch(e){say(e.message||'Rotation failed.','err');if(window.dxToast)window.dxToast('Rotation failed: '+(e.message||e),'err')}
+  btn.disabled=false;
+ };
+}
+
+/* ----- Crop PDF ----- */
+function drawCrop(){
+ customShell('pdf-crop',
+  '<p class="note">Move the sliders to trim margins from every page. The shaded area will be removed. Percentages are of each page’s own size.</p>'+
+  sliderRow('cropTop','Crop from top',0,45,0,'%')+sliderRow('cropBottom','Crop from bottom',0,45,0,'%')+
+  sliderRow('cropLeft','Crop from left',0,45,0,'%')+sliderRow('cropRight','Crop from right',0,45,0,'%')+
+  '<div class="row"><button id="cropReset">Reset crop</button></div>'+
+  '<div class="previewWrap" id="cropWrap" hidden><img id="cropImg" alt="First page preview"><div class="cropShade" id="cropShade"></div></div>','Crop PDF');
+ var st={file:null,pdf:null};
+ function vals(){return{top:+$('cropTop').value,bottom:+$('cropBottom').value,left:+$('cropLeft').value,right:+$('cropRight').value}}
+ function paint(){
+  var v=vals(),sh=$('cropShade');if(!sh)return;
+  sh.style.left=v.left+'%';sh.style.right=v.right+'%';sh.style.top=v.top+'%';sh.style.bottom=v.bottom+'%';
+ }
+ ['cropTop','cropBottom','cropLeft','cropRight'].forEach(function(id){bindSlider(id,'%',paint)});
+ $('cropReset').onclick=function(){
+  ['cropTop','cropBottom','cropLeft','cropRight'].forEach(function(id){$(id).value=0;$(id+'V').textContent='0%'});
+  paint();
+ };
+ bindPdfFile(st,'-cropped',async function(){
+  $('cropWrap').hidden=false;await firstPagePreview(st,'cropImg');paint();
+ });
+ $('trun').onclick=async function(){
+  var btn=this,v=vals();
+  if(!v.top&&!v.bottom&&!v.left&&!v.right){say('Move at least one crop slider first.','err');return}
+  btn.disabled=true;say('Processing…');
+  try{
+   var doc=await PDFLib.PDFDocument.load(st.pdf.buf.slice(0));
+   doc.getPages().forEach(function(p){
+    var box=p.getCropBox(),nb=cropBoxMath(box,v.top,v.bottom,v.left,v.right);
+    p.setCropBox(nb.x,nb.y,nb.width,nb.height);
+    p.setMediaBox(nb.x,nb.y,nb.width,nb.height);
+    try{p.setTrimBox(nb.x,nb.y,nb.width,nb.height)}catch(_){}
+   });
+   var bytes=await doc.save(),name=outPdfName($('outName').value,stem(st.file)+'-cropped');
+   resultCard($('tres'),new Blob([bytes],{type:'application/pdf'}),name,st.file.size,'Crop is applied to every page. Keep your original if you may need the trimmed margins later.');
+   say('Done. Download your cropped PDF below.','ok');
+  }catch(e){say(e.message||'Crop failed.','err');if(window.dxToast)window.dxToast('Crop failed: '+(e.message||e),'err')}
+  btn.disabled=false;
+ };
+}
+
+/* ----- Watermark with position ----- */
+function watermarkCanvas(text,size,color){
+ var scale=3,c=document.createElement('canvas'),x=c.getContext('2d');
+ var font='700 '+(size*scale)+'px Arial, sans-serif';
+ x.font=font;
+ var w=Math.ceil(x.measureText(text).width)+size*scale*.6,h=Math.ceil(size*scale*1.7);
+ c.width=Math.max(2,w);c.height=Math.max(2,h);
+ x=c.getContext('2d');x.font=font;x.fillStyle=color;x.textAlign='center';x.textBaseline='middle';
+ x.fillText(text,c.width/2,c.height/2);
+ return c;
+}
+function drawWatermark(){
+ customShell('pdf-watermark',
+  '<label class="f"><span>Watermark text (Urdu, Arabic and other scripts work too)</span><input type="text" id="wmText" value="CONFIDENTIAL"></label>'+
+  sliderRow('wmX','Move left / right (position X)',0,100,50,'%')+
+  sliderRow('wmY','Move up / down (position Y)',0,100,50,'%')+
+  sliderRow('wmSize','Text size',12,120,48,' pt')+
+  sliderRow('wmRot','Rotation',-90,90,45,'°')+
+  sliderRow('wmOp','Opacity',5,90,25,'%')+
+  '<label class="f"><span>Colour</span><input type="color" id="wmColor" value="#808080"></label>'+
+  '<div class="previewWrap" id="wmWrap" hidden><img id="wmImg" alt="First page preview"><span id="wmPrev"></span></div>'+
+  '<p class="note">Preview shows the first page. The watermark is placed at the same relative position on every page.</p>','Add watermark');
+ var st={file:null,pdf:null,pageW:595};
+ function paint(){
+  var p=$('wmPrev');if(!p)return;
+  p.textContent=$('wmText').value||' ';
+  p.style.left=$('wmX').value+'%';p.style.top=$('wmY').value+'%';
+  p.style.opacity=$('wmOp').value/100;p.style.color=$('wmColor').value;
+  p.style.fontSize='calc('+($('wmSize').value/st.pageW*100)+'cqw)';
+  p.style.transform='translate(-50%,-50%) rotate('+$('wmRot').value+'deg)';
+ }
+ ['wmX','wmY','wmSize','wmRot','wmOp'].forEach(function(id){bindSlider(id,id==='wmSize'?' pt':id==='wmRot'?'°':'%',paint)});
+ $('wmText').oninput=paint;$('wmColor').oninput=paint;
+ bindPdfFile(st,'-watermarked',async function(){
+  $('wmWrap').hidden=false;
+  var th=await firstPagePreview(st,'wmImg');st.pageW=th.w;paint();
+ });
+ $('trun').onclick=async function(){
+  var btn=this,text=$('wmText').value.trim();
+  if(!text){say('Enter the watermark text first.','err');return}
+  btn.disabled=true;say('Processing…');
+  try{
+   var doc=await PDFLib.PDFDocument.load(st.pdf.buf.slice(0));
+   var size=+$('wmSize').value,canvas=watermarkCanvas(text,size,$('wmColor').value);
+   var png=await new Promise(function(r){canvas.toBlob(r,'image/png')});
+   var img=await doc.embedPng(await png.arrayBuffer());
+   var iw=canvas.width/3,ih=canvas.height/3;
+   doc.getPages().forEach(function(p){
+    var cb=p.getCropBox(),pl=wmPlacement(cb.width,cb.height,iw,ih,+$('wmX').value,+$('wmY').value,+$('wmRot').value);
+    p.drawImage(img,{x:cb.x+pl.x,y:cb.y+pl.y,width:iw,height:ih,opacity:$('wmOp').value/100,rotate:PDFLib.degrees(pl.rotate)});
+   });
+   var bytes=await doc.save(),name=outPdfName($('outName').value,stem(st.file)+'-watermarked');
+   resultCard($('tres'),new Blob([bytes],{type:'application/pdf'}),name,st.file.size,'A visible watermark is a marker, not security — it can be covered or removed by determined editing.');
+   say('Done. Download your watermarked PDF below.','ok');
+  }catch(e){say(e.message||'Watermark failed.','err');if(window.dxToast)window.dxToast('Watermark failed: '+(e.message||e),'err')}
+  btn.disabled=false;
+ };
+}
+
+/* ----- Compress PDF ----- */
+function drawCompress(){
+ customShell('pdf-compress',
+  '<label class="f"><span>Compression level</span><select id="cpPreset"><option value="balanced" selected>Balanced (recommended)</option><option value="small">Smallest size</option><option value="high">High quality</option></select></label>'+
+  '<p class="warn"><b>Please note:</b> pages are rebuilt as images. This makes scanned/photo PDFs much smaller, but selectable text and links are lost. Keep your original file.</p>'+
+  '<div class="previewWrap" id="cpWrap" hidden><img id="cpImg" alt="First page preview"></div>','Compress PDF');
+ var st={file:null,pdf:null};
+ bindPdfFile(st,'-compressed',async function(){
+  if(st.pdf.n>60)throw new Error('This PDF has '+st.pdf.n+' pages. Split it first (maximum 60 pages).');
+  $('cpWrap').hidden=false;await firstPagePreview(st,'cpImg');
+ });
+ $('trun').onclick=async function(){
+  var btn=this,preset=$('cpPreset').value;
+  var cfg={small:{scale:1.1,q:.55},balanced:{scale:1.6,q:.72},high:{scale:2.2,q:.85}}[preset];
+  btn.disabled=true;
+  try{
+   var out=await PDFLib.PDFDocument.create();
+   for(var i=1;i<=st.pdf.n;i++){
+    say('Compressing page '+i+' of '+st.pdf.n+'…');
+    var page=await st.pdf.doc.getPage(i),vp=page.getViewport({scale:1});
+    var c=await pdfCanvas(st.pdf.doc,i,cfg.scale);
+    var blob=await cb(c,'image/jpeg',cfg.q);
+    var img=await out.embedJpg(await blob.arrayBuffer());
+    var np=out.addPage([vp.width,vp.height]);
+    np.drawImage(img,{x:0,y:0,width:vp.width,height:vp.height});
+   }
+   var bytes=await out.save({useObjectStreams:true}),name=outPdfName($('outName').value,stem(st.file)+'-compressed');
+   var saved=st.file.size-bytes.byteLength;
+   resultCard($('tres'),new Blob([bytes],{type:'application/pdf'}),name,st.file.size,
+    saved>0?'You saved '+kb(saved)+' ('+Math.round(saved/st.file.size*100)+'% smaller). Text is now part of the page image.':'This PDF was already small. Try “Smallest size”, or keep the original.');
+   say('Done. Download your compressed PDF below.','ok');
+  }catch(e){say(e.message||'Compression failed.','err');if(window.dxToast)window.dxToast('Compression failed: '+(e.message||e),'err')}
+  btn.disabled=false;
+ };
+}
+
+/* ----- Sign PDF ----- */
+function drawSign(){
+ customShell('pdf-sign',
+  '<p class="note"><b>Visual signature only.</b> This places a picture of your signature on the page. It is not a certified digital signature and does not prove who signed.</p>'+
+  '<h3>Draw your signature</h3><canvas id="sigPad" width="640" height="200" class="sigPad"></canvas>'+
+  '<div class="row"><button id="sigClear">Clear drawing</button></div>'+
+  '<label class="f"><span>…or type your name</span><input type="text" id="sigName" placeholder="Your name"></label>'+
+  '<div class="row"><button id="sigType">Use typed name</button></div>'+
+  sliderRow('sigX','Move left / right (position X)',0,100,70,'%')+
+  sliderRow('sigY','Move up / down (position Y)',0,100,85,'%')+
+  sliderRow('sigW','Signature width',10,60,30,'% of page')+
+  '<label class="f"><span>Put signature on</span><select id="sigPages"><option value="last" selected>Last page</option><option value="first">First page</option><option value="all">Every page</option><option value="one">One page number…</option></select></label>'+
+  '<label class="f"><span>Page number (only for “One page number”)</span><input type="text" id="sigPageNo" value="1"></label>'+
+  '<div class="previewWrap" id="sigWrap" hidden><img id="sigImg" alt="Page preview"><img id="sigPrev" alt="Signature preview"></div>','Sign PDF');
+ var st={file:null,pdf:null,hasSig:false};
+ var pad=$('sigPad'),px=pad.getContext('2d');px.lineWidth=3;px.lineCap='round';px.lineJoin='round';px.strokeStyle='#1b2a6b';
+ var drawing=false,last=null;
+ function padPos(e){var r=pad.getBoundingClientRect();return[(e.clientX-r.left)*pad.width/r.width,(e.clientY-r.top)*pad.height/r.height]}
+ function paint(){
+  var p=$('sigPrev');if(!p)return;
+  p.style.left=$('sigX').value+'%';p.style.top=$('sigY').value+'%';p.style.width=$('sigW').value+'%';
+  p.style.display=st.hasSig?'block':'none';
+ }
+ function refreshSigPreview(){
+  if(st.hasSig)$('sigPrev').src=pad.toDataURL('image/png');
+  paint();
+ }
+ pad.addEventListener('pointerdown',function(e){drawing=true;last=padPos(e);try{pad.setPointerCapture(e.pointerId)}catch(_){}e.preventDefault()});
+ pad.addEventListener('pointermove',function(e){
+  if(!drawing)return;var q=padPos(e);
+  px.beginPath();px.moveTo(last[0],last[1]);px.lineTo(q[0],q[1]);px.stroke();last=q;st.hasSig=true;
+ });
+ ['pointerup','pointercancel'].forEach(function(n){pad.addEventListener(n,function(){if(drawing){drawing=false;refreshSigPreview()}})});
+ $('sigClear').onclick=function(){px.clearRect(0,0,pad.width,pad.height);st.hasSig=false;$('sigName').value='';paint()};
+ $('sigType').onclick=function(){
+  var name=$('sigName').value.trim();
+  if(!name){say('Type your name first, or draw your signature above.','err');return}
+  px.clearRect(0,0,pad.width,pad.height);
+  px.fillStyle='#1b2a6b';px.textAlign='center';px.textBaseline='middle';
+  var size=72;px.font='italic 700 '+size+'px "Segoe Script","Brush Script MT",cursive';
+  while(px.measureText(name).width>pad.width-40&&size>20){size-=4;px.font='italic 700 '+size+'px "Segoe Script","Brush Script MT",cursive'}
+  px.fillText(name,pad.width/2,pad.height/2);
+  st.hasSig=true;refreshSigPreview();say('Typed signature ready. Move it with the sliders.','ok');
+ };
+ ['sigX','sigY','sigW'].forEach(function(id){bindSlider(id,id==='sigW'?'% of page':'%',paint)});
+ async function previewPage(){
+  if(!st.pdf)return;
+  var mode=$('sigPages').value,idx=mode==='first'||mode==='all'?0:mode==='last'?st.pdf.n-1:Math.max(0,Math.min(st.pdf.n-1,(parseInt($('sigPageNo').value,10)||1)-1));
+  var th=await pageThumb(st.pdf.doc,idx,640);
+  $('sigImg').src=th.url;$('sigWrap').hidden=false;paint();
+ }
+ $('sigPages').onchange=previewPage;$('sigPageNo').oninput=previewPage;
+ bindPdfFile(st,'-signed',async function(){await previewPage();refreshSigPreview()});
+ $('trun').onclick=async function(){
+  var btn=this;
+  if(!st.hasSig){say('Draw your signature, or type your name and press “Use typed name”.','err');return}
+  btn.disabled=true;say('Processing…');
+  try{
+   var doc=await PDFLib.PDFDocument.load(st.pdf.buf.slice(0)),n=doc.getPageCount(),mode=$('sigPages').value,idx=[];
+   if(mode==='all')idx=doc.getPageIndices();
+   else if(mode==='first')idx=[0];
+   else if(mode==='last')idx=[n-1];
+   else{var pn=parseInt($('sigPageNo').value,10);if(!(pn>=1&&pn<=n))throw new Error('Page number must be between 1 and '+n+'.');idx=[pn-1]}
+   var png=await new Promise(function(r){pad.toBlob(r,'image/png')});
+   var img=await doc.embedPng(await png.arrayBuffer());
+   idx.forEach(function(i){
+    var p=doc.getPage(i),cbx=p.getCropBox(),w=cbx.width*+$('sigW').value/100,h=w*pad.height/pad.width;
+    var pl=wmPlacement(cbx.width,cbx.height,w,h,+$('sigX').value,+$('sigY').value,0);
+    p.drawImage(img,{x:cbx.x+pl.x,y:cbx.y+pl.y,width:w,height:h});
+   });
+   var bytes=await doc.save(),name=outPdfName($('outName').value,stem(st.file)+'-signed');
+   resultCard($('tres'),new Blob([bytes],{type:'application/pdf'}),name,st.file.size,'Visual signature placed on '+(mode==='all'?'every page':'page '+(idx[0]+1))+'. This is not a certified digital signature.');
+   say('Done. Download your signed PDF below.','ok');
+  }catch(e){say(e.message||'Signing failed.','err');if(window.dxToast)window.dxToast('Signing failed: '+(e.message||e),'err')}
+  btn.disabled=false;
+ };
+}
+
+var CUSTOM={'pdf-rotate':drawRotate,'pdf-crop':drawCrop,'pdf-watermark':drawWatermark,'pdf-compress':drawCompress,'pdf-sign':drawSign};
+window.__dx={normAngle:normAngle,cropBoxMath:cropBoxMath,wmPlacement:wmPlacement,outPdfName:outPdfName};
+
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('/sw.js').catch(function(){});
-setTimeout(appBanner,4000);
 
 /* ---------- Router ---------- */
 var inited={};
+function currentRoute(){
+ var h=location.hash||'';
+ if(h.indexOf('#/')===0){var hr=h.replace(/^#\/?/,'').split('?')[0];return hr||'home'}
+ return window.DX_ROUTE||'home';
+}
+function hubHtml(){
+ var pdf=T.filter(function(t){return t[3]==='PDF'});
+ return '<h1>PDF Tools</h1><p>Free PDF tools that run in your browser — merge, split, rotate, crop, compress, sign, watermark and more. No sign-up required, and your files stay on your device.</p>'+
+ '<div class="grid">'+pdf.map(card).join('')+'</div>'+
+ '<h2>Popular PDF guides</h2><div class="grid">'+ART.filter(function(x){return['how-to-compress-a-pdf','how-to-crop-a-pdf','how-to-sign-a-pdf','how-to-rotate-pdf-pages','how-to-add-a-watermark-to-a-pdf','how-to-merge-pdf-files'].indexOf(x[0])>=0}).map(function(x){return'<a class="tc" href="/blog/'+x[0]+'/"><b>'+esc(x[1])+'</b><small>'+esc(x[2])+'</small></a>'}).join('')+'</div>';
+}
 function route(){
- var r=(location.hash.replace(/^#\/?/,'')||window.DX_ROUTE||'home').split('?')[0],view='v-home';
+ var r=currentRoute(),view='v-home';
  if($('s-cam')&&!$('s-cam').hidden&&$('bCamX'))$('bCamX').click();
- if(r==='home')view='v-home';else if(r==='scanner')view='v-scanner';else if(r==='ocr')view='v-ocr';else if(r==='resume')view='v-resume';else if(r==='cover')view='v-cover';
- else if(r==='contact')view='v-contact';else if(r==='app')view='v-app';else if(r==='img-text-edit')view='v-ite';else if(r==='wordcount'||r==='case')view='v-text';else if(r==='blog'||(r.indexOf('blog-')===0&&ARTB[r.slice(5)]))view='v-page';else if(AIT[r]&&inT(r))view='v-ai';else if(P[r]&&inT(r))view='v-tool';else if(PAGES[r])view='v-page';else{view='v-page';r='404'}
+ if(r==='home')view='v-home';
+ else if(r==='scanner')view='v-scanner';
+ else if(r==='ocr')view='v-ocr';
+ else if(r==='resume')view='v-resume';
+ else if(r==='cover')view='v-cover';
+ else if(r==='contact')view='v-contact';
+ else if(r==='img-text-edit')view='v-ite';
+ else if(r==='wordcount'||r==='case')view='v-text';
+ else if(r==='pdf-tools')view='v-page';
+ else if(r==='blog'||(r.indexOf('blog-')===0&&ARTB[r.slice(5)]))view='v-page';
+ else if(AIT[r]&&inT(r))view='v-ai';
+ else if((P[r]||CUSTOM[r])&&inT(r))view='v-tool';
+ else if(PAGES[r])view='v-page';
+ else{view='v-page';r='404'}
  [].forEach.call(document.querySelectorAll('.view'),function(v){v.hidden=v.id!==view});
  say('');ldSet(null);seoLoad(r);
- if(view==='v-tool')drawTool(r);if(view==='v-ai')drawAi(r);
- if(view==='v-text')drawText(r);if(view==='v-contact')ctInit();if(view==='v-app')appPage();if(view==='v-ite')iteShow();
- if(view==='v-page'&&(r==='blog'||r.indexOf('blog-')===0)){$('v-page').innerHTML=blogHtml(r);if(r!=='blog')ldSet(articleLd(r.slice(5)))}else if(view==='v-page'){var pg=PAGES[r]||['Page not found','This page does not exist. <a href="#/">Go to all tools</a>.'];$('v-page').innerHTML='<h1>'+pg[0]+'</h1><div class="card"><p>'+pg[1]+'</p></div>'}
+ if(view==='v-tool')drawTool(r);
+ if(view==='v-ai')drawAi(r);
+ if(view==='v-text')drawText(r);
+ if(view==='v-contact')ctInit();
+ if(view==='v-ite')iteShow();
+ if(view==='v-page'){
+  if(r==='pdf-tools'){$('v-page').innerHTML=hubHtml()}
+  else if(r==='blog'||r.indexOf('blog-')===0){$('v-page').innerHTML=blogHtml(r);if(r!=='blog')ldSet(articleLd(r.slice(5)))}
+  else if(PAGES[r]){$('v-page').innerHTML='<h1>'+PAGES[r][0]+'</h1><div class="card">'+PAGES[r][1]+'</div>'}
+  else{$('v-page').innerHTML='<h1>Page not found</h1><div class="card"><p>This page does not exist. Try a popular tool instead:</p><p><a class="btn p" href="/">All tools</a> <a class="btn" href="/scanner/">Scanner</a> <a class="btn" href="/pdf-tools/">PDF tools</a> <a class="btn" href="/ocr/">OCR</a></p></div>'}
+ }
  if(view==='v-scanner'){lib('jspdf').catch(function(e){say(e.message,'err')});if(window.loadCV)window.loadCV()}
  if(view==='v-ocr'){if(OCR_SRC)ocrShow(OCR_SRC.toDataURL('image/jpeg',.6))}
  if(view==='v-resume'){if(!inited.r){inited.r=1;rvAll()}else fit('rvWrap');setTimeout(function(){fit('rvWrap')},50)}
  if(view==='v-cover'){if(!inited.c){inited.c=1;clAll()}else fit('clWrap');setTimeout(function(){fit('clWrap')},50)}
- document.title=TITLE[r]||'Doxlio';window.scrollTo(0,0);
- [].forEach.call(document.querySelectorAll('nav a'),function(a){a.className=a.getAttribute('href')==='#/'+r?'on':''});
+ document.title=r==='404'?'Page not found – Doxlio':(TITLE[r]||'Doxlio');
+ window.scrollTo(0,0);
+ var active=r==='home'?'/':r==='blog'||r.indexOf('blog-')===0?'/blog/':'/'+r+'/';
+ [].forEach.call(document.querySelectorAll('nav a'),function(a){
+  var href=a.getAttribute('href');
+  a.className=(href===active||(href==='/pdf-tools/'&&(r.indexOf('pdf-')===0||r==='img-pdf'||r==='text-pdf')))?'on':'';
+ });
 }
 window.addEventListener('hashchange',route);
 drawHome('');drawGuides();
