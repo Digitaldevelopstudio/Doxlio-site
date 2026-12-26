@@ -84,3 +84,12 @@ input[aria-invalid="true"],select[aria-invalid="true"],textarea[aria-invalid="tr
 .exportReady{border:2px solid #168a4d;border-radius:14px;padding:14px;margin:12px 0;background:var(--bg)}
 .exportReady h3{margin-top:0;color:#168a4d}
 .resultPrev{display:block;max-width:260px;max-height:260px;margin:10px auto;border:1px solid var(--bd);border-radius:10px;background:#fff}
+
+/* Share row + toast share action */
+.shareRow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 4px;padding:12px 14px;background:var(--card);border:1px solid var(--bd);border-radius:14px;font-size:14px;color:var(--mut)}
+.shareRow a{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border:1px solid var(--bd);border-radius:10px;text-decoration:none;color:var(--tx);background:var(--bg)}
+.shareRow a:hover{border-color:var(--ac)}
+.dxToast{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap}
+.dxToastShare{min-height:36px;padding:6px 12px;border:1px solid #ffffff88;background:transparent;color:#fff;border-radius:9px;font-weight:700;cursor:pointer}
+.dxToastShare:hover{background:#ffffff2b}
+#ocrOut[dir="rtl"]{font-size:17px;line-height:1.9}
