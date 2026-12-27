@@ -1,6 +1,6 @@
 // Doxlio service worker: network-first, so updates show immediately.
 // The cache is only an offline fallback for the site's own files (never user documents).
-const V='dx-v5';
+const V='dx-v6';
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(
   caches.keys()
